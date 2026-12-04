@@ -11,8 +11,7 @@ aliases: [centroid classifier, Rocchio]
 
 Rocchio represents each class by the centroid of its labeled document vectors:
 
-$$\vec{\mu}_c=\frac{1}{|D_c|}\sum_{\vec d\in D_c}\vec d
-\]
+$$\vec{\mu}_c=\frac{1}{|D_c|}\sum_{\vec d\in D_c}\vec d$$
 
 A new document receives the label of the nearest centroid. For two classes, the perpendicular bisector between centroids is a simple decision boundary; multiple centroids form a Voronoi-style partition.
 
