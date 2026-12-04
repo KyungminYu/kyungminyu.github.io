@@ -12,6 +12,18 @@ author:
 show_excerpts: true
 permalink: /blog/:year/:month/:day/:title/
 
+collections:
+  concepts:
+    output: true
+    permalink: /concepts/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: concepts
+    values:
+      layout: page
+
 minima:
   skin: auto
   social_links:

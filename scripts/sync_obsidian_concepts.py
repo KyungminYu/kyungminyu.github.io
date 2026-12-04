@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Publish only the Obsidian Concept folder into the Jekyll collection.
+
+This script intentionally does not run git commit or git push. Generated files
+are marked and tracked in a manifest so unrelated files are never deleted.
+"""
+
+from __future__ import annotations
+
+import argparse
+import fcntl
+import hashlib
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+
+DEFAULT_SOURCE = (
+    Path.home()
+    / "Library/Mobile Documents/iCloud~md~obsidian/Documents/Note taking/20. Concept"
+)
+DEFAULT_REPO = Path(__file__).resolve().parents[1]
+GENERATED_MARKER = "# Generated from the private Obsidian vault. Do not edit here."
+WIKILINK_RE = re.compile(r"(!?)\[\[([^\]]+)\]\]")
+
+
+def slugify(title: str) -> str:
+    value = unicodedata.normalize("NFC", title).strip().lower()
+    value = re.sub(r"[\\/:*?\"<>|#%{}]", "-", value)
+    value = re.sub(r"\s+", "-", value)
+    value = re.sub(r"-+", "-", value).strip("-.")
+    return value or "concept"
+
+
+def yaml_string(value: str) -> str:
+    return json.dumps(value, ensure_ascii=False)
+
+
+def split_front_matter(text: str) -> tuple[list[str], str]:
+    if not text.startswith("---\n"):
+        return [], text
+    end = text.find("\n---\n", 4)
+    if end == -1:
+        return [], text
+    lines = text[4:end].splitlines()
+    body = text[end + 5 :]
+    preserved = [
+        line
+        for line in lines
+        if not re.match(r"^(layout|title|permalink|source_note):\s*", line)
+    ]
+    return preserved, body
+
+
+def convert_wikilinks(
+    text: str, slug_by_title: dict[str, str], warnings: list[str], source_name: str
+) -> str:
+    # Attachments are private source material. Remove any line that references a
+    # PDF instead of exposing its filename or leaving a broken public link.
+    kept_lines: list[str] = []
+    for line in text.splitlines(keepends=True):
+        if ".pdf" in line.lower():
+            warnings.append(f"{source_name}: removed private PDF reference")
+            continue
+        kept_lines.append(line)
+    text = "".join(kept_lines)
+
+    def replace(match: re.Match[str]) -> str:
+        embed = match.group(1) == "!"
+        raw = match.group(2).replace(r"\|", "|")
+        target_and_anchor, sep, label = raw.partition("|")
+        target, anchor_sep, anchor = target_and_anchor.partition("#")
+        target = target.strip()
+        label = label.strip() if sep else (anchor.strip() if anchor_sep else target)
+        key = unicodedata.normalize("NFC", Path(target).stem)
+
+        if embed:
+            warnings.append(f"{source_name}: skipped Obsidian embed [[{raw}]]")
+            return label
+
+        slug = slug_by_title.get(key)
+        if slug is None:
+            warnings.append(f"{source_name}: private or missing link [[{raw}]] kept as text")
+            return label
+
+        suffix = ""
+        if anchor_sep and anchor.strip():
+            suffix = "#" + slugify(anchor)
+        return f"[{label}]({{{{ '/concepts/{slug}/{suffix}' | relative_url }}}})"
+
+    return WIKILINK_RE.sub(replace, text)
+
+
+def unique_slugs(files: list[Path]) -> dict[str, str]:
+    result: dict[str, str] = {}
+    used: set[str] = set()
+    for path in files:
+        title = unicodedata.normalize("NFC", path.stem)
+        slug = slugify(title)
+        if slug in used:
+            digest = hashlib.sha1(title.encode("utf-8")).hexdigest()[:8]
+            slug = f"{slug}-{digest}"
+        used.add(slug)
+        result[title] = slug
+    return result
+
+
+def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
+    source = source.expanduser().resolve()
+    repo = repo.expanduser().resolve()
+    destination = repo / "_concepts"
+    manifest_path = repo / ".concept-sync-manifest.json"
+    lock_path = repo / ".git" / "concept-sync.lock"
+
+    if not source.is_dir():
+        print(f"ERROR: source folder does not exist: {source}", file=sys.stderr)
+        return 2
+    if not (repo / ".git").is_dir():
+        print(f"ERROR: destination is not the expected Git repository: {repo}", file=sys.stderr)
+        return 2
+
+    files = sorted(source.rglob("*.md"), key=lambda p: unicodedata.normalize("NFC", str(p)))
+
+    previous: set[str] = set()
+    if manifest_path.exists():
+        try:
+            previous = set(json.loads(manifest_path.read_text(encoding="utf-8")).get("files", []))
+        except (json.JSONDecodeError, OSError):
+            print("ERROR: invalid concept sync manifest; refusing to delete files", file=sys.stderr)
+            return 2
+
+    if not files and previous and not allow_empty:
+        print(
+            "ERROR: source temporarily returned zero Markdown files; "
+            "refusing to remove generated concepts",
+            file=sys.stderr,
+        )
+        return 2
+
+    slug_by_title = unique_slugs(files)
+    warnings: list[str] = []
+    outputs: dict[str, str] = {}
+
+    for path in files:
+        title = unicodedata.normalize("NFC", path.stem)
+        slug = slug_by_title[title]
+        raw = path.read_text(encoding="utf-8")
+        preserved_front_matter, body = split_front_matter(raw)
+        body = convert_wikilinks(body, slug_by_title, warnings, path.name)
+        front_matter = [
+            "---",
+            f"title: {yaml_string(title)}",
+            f"permalink: /concepts/{slug}/",
+            f"source_note: {yaml_string(path.name)}",
+            *preserved_front_matter,
+            "---",
+            GENERATED_MARKER,
+            "",
+        ]
+        relative = f"_concepts/{slug}.md"
+        outputs[relative] = "\n".join(front_matter) + body.lstrip("\n")
+
+    changed: list[str] = []
+    removed = sorted(previous - set(outputs))
+    for relative, content in outputs.items():
+        target = repo / relative
+        old = target.read_text(encoding="utf-8") if target.exists() else None
+        if old != content:
+            changed.append(relative)
+            if not check:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(content, encoding="utf-8")
+
+    if not check:
+        for relative in removed:
+            target = repo / relative
+            if target.is_file() and GENERATED_MARKER in target.read_text(encoding="utf-8")[:500]:
+                target.unlink()
+        manifest = {"files": sorted(outputs)}
+        manifest_path.write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+
+    mode = "CHECK" if check else "SYNC"
+    print(f"{mode}: {len(outputs)} concepts; {len(changed)} changed; {len(removed)} removed")
+    for warning in warnings:
+        print(f"WARNING: {warning}")
+    return 1 if check and (changed or removed) else 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--source", type=Path, default=DEFAULT_SOURCE)
+    parser.add_argument("--repo", type=Path, default=DEFAULT_REPO)
+    parser.add_argument("--check", action="store_true")
+    parser.add_argument(
+        "--allow-empty",
+        action="store_true",
+        help="allow an intentionally empty source folder to remove all generated concepts",
+    )
+    args = parser.parse_args()
+    lock_path = args.repo.expanduser().resolve() / ".git" / "concept-sync.lock"
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with lock_path.open("w") as lock_file:
+        fcntl.flock(lock_file, fcntl.LOCK_EX)
+        return sync(args.source, args.repo, args.check, args.allow_empty)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
