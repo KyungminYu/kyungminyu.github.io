@@ -4,6 +4,7 @@ permalink: /concepts/constrained-optimization과-projected-gradient-descent/
 source_note: "Constrained Optimization과 Projected Gradient Descent.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 ## Constrained problem
 
 $$
@@ -54,13 +55,6 @@ $$
 
 Box clipping이나 equality projection 하나만으로는 교집합 projection이 보장되지 않는다. 모든 constraint를 동시에 만족하는 feasible set으로 투영해야 한다.
 
-## 시험 체크
-
-- [ ] Gradient step과 projection step을 구분한다.
-- [ ] Minimization과 maximization에서 부호를 구분한다.
-- [ ] Box/equality constraint의 기하학적 의미를 설명한다.
-- [ ] 단순 clipping만으로 SVM dual feasibility가 보장되지 않는 이유를 설명한다.
-
 ## 연결
 
-[Support Vector Machine]({{ '/concepts/support-vector-machine/' | relative_url }}) · [Quadratic Form과 PSD]({{ '/concepts/quadratic-form과-psd/' | relative_url }}) · [부분공간 Span 직교 Projection]({{ '/concepts/부분공간-span-직교-projection/' | relative_url }})
+[Support Vector Machine](/concepts/support-vector-machine/) · [Quadratic Form과 PSD](/concepts/quadratic-form과-psd/) · [부분공간 Span 직교 Projection](/concepts/부분공간-span-직교-projection/)

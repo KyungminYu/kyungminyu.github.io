@@ -4,6 +4,7 @@ permalink: /concepts/empirical-risk-minimization/
 source_note: "Empirical Risk Minimization.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Empirical Risk Minimization
 
 Training sample에서 평균 loss가 가장 작은 parameter를 선택한다.
@@ -22,7 +23,7 @@ ERM은 학습 문제를 **model family + loss + optimization**으로 분해한�
 
 ## 연결
 
-[선형 모델]({{ '/concepts/선형-모델/' | relative_url }}) · [Gradient Descent와 SGD]({{ '/concepts/gradient-descent와-sgd/' | relative_url }}) · [Regularization]({{ '/concepts/regularization/' | relative_url }}) · [일반화와 모델 평가]({{ '/concepts/일반화와-모델-평가/' | relative_url }})
+[선형 모델](/concepts/선형-모델/) · [Gradient Descent와 SGD](/concepts/gradient-descent와-sgd/) · [Regularization](/concepts/regularization/) · [일반화와 모델 평가](/concepts/일반화와-모델-평가/)
 
 ## 근거
 

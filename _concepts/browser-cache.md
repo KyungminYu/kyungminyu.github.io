@@ -4,6 +4,7 @@ permalink: /concepts/browser-cache/
 source_note: "Browser Cache.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 사용자 브라우저나 기기에 저장된다 
 User device -> Browser cache
 

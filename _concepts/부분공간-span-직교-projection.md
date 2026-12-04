@@ -4,6 +4,7 @@ permalink: /concepts/부분공간-span-직교-projection/
 source_note: "부분공간 Span 직교 Projection.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # 부분공간, Span, 직교, Projection
 
 ## Span과 column space
@@ -44,9 +45,4 @@ $$P_X=X\left(X^\top X\right)^{-1}X^\top,$$
 $$\hat y=P_Xy.$$
 
 (P_X^2=P_X), $P_X^\top=P_X$가 성립한다.
-
-## 시험 체크
-
-- [ ] $X^\top r=0$의 기하학적 의미를 설명할 수 있다.
-- [ ] representer theorem의 orthogonal component 논리를 재현할 수 있다.
 

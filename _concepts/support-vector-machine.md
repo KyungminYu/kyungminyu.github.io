@@ -4,6 +4,7 @@ permalink: /concepts/support-vector-machine/
 source_note: "Support Vector Machine.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 ## Hard margin
 
 $$\min_{w,b}\frac12\|w\|_2^2
@@ -57,7 +58,7 @@ Feasible set은 box와 hyperplane의 교집합이다. Gradient ascent 뒤 이 �
 
 ## 연결
 
-[손실 함수와 마진]({{ '/concepts/손실-함수와-마진/' | relative_url }}) · [Kernel Method]({{ '/concepts/kernel-method/' | relative_url }}) · [Regularization]({{ '/concepts/regularization/' | relative_url }}) · [Constrained Optimization과 Projected Gradient Descent]({{ '/concepts/constrained-optimization과-projected-gradient-descent/' | relative_url }})
+[손실 함수와 마진](/concepts/손실-함수와-마진/) · [Kernel Method](/concepts/kernel-method/) · [Regularization](/concepts/regularization/) · [Constrained Optimization과 Projected Gradient Descent](/concepts/constrained-optimization과-projected-gradient-descent/)
 
 ## 근거
 

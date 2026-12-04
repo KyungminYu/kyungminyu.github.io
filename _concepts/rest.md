@@ -4,6 +4,7 @@ permalink: /concepts/rest/
 source_note: "REST.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 REST(Representational State Transfer)는 웹의 장점을 최대한 활용하기 위해 만들어진 아키텍처 스타일(설계원칙)이다. 특정 기술이나 라이브러리가 아니라 "웹상의 모든 자원에  고유한 주소를 부여하고 HTTP 표준 메서드 만으로 데이터를 주고 받자는 약속"
 
 - **REST의 3가지 요소**
@@ -29,7 +30,7 @@ REST(Representational State Transfer)는 웹의 장점을 최대한 활용하기
 REST는 URL 주소에 동작이 들어가면 안된다.
 REST의 특징
 - Stateless: 서버는 클라이언트의 이전 요청 상태를 기억하지 않는다. -> 클라이언트가 요청보낼 때 필요한 정보를 모두 답아 보내야 한다(책임이 클라이언트에게 있음) -> 서버를 여러대로 늘리기 쉬움(Scale out)
-- Cacheable: HTTP를 그대로 쓰기때문에 브라우저나 [CDN]({{ '/concepts/cdn/' | relative_url }})의 기존 캐싱 기능을 별도 구현없이 사용할 수있음
+- Cacheable: HTTP를 그대로 쓰기때문에 브라우저나 [CDN](/concepts/cdn/)의 기존 캐싱 기능을 별도 구현없이 사용할 수있음
 - Uniform Interface: 어떤 언어나, 어떤 기기에서 호출하단 HTTP 표준 규격만 따르면 동일하게 동작한다. 서버와 클라이언트가 서로의 내부 구현을 잘 몰라도 독립적인 개발 가능
   
 장단점

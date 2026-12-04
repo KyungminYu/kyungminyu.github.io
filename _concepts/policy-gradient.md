@@ -4,7 +4,8 @@ permalink: /concepts/policy-gradient/
 source_note: "Policy Gradient.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
-- [Policy]({{ '/concepts/policy/' | relative_url }}) Gradient가 필요한 이유
+
+- [Policy](/concepts/policy/) Gradient가 필요한 이유
   - 기존 value-based 방법은 각 행동의 가치 $Q(s,a)$를 학습한 후, 가장 가치가 높은 행동을 선택한다.
   - 하지만 행동의 가치를 각각 계산하는 대신, 상태 $s$에서 어떤 행동을 선택할지 나타내는 확률분포 $\pi_\theta(a\mid s)$를 직접 학습할 수도 있다.
   - 이것은 확률적인 행동 선택이 필요하거나 action space가 복잡할 때 유용하다.
@@ -17,7 +18,7 @@ source_note: "Policy Gradient.md"
   즉, 좋은 보상을 받은 행동의 선택 확률은 높이고, 나쁜 보상을 받은 행동의 선택 확률은 낮추도록 Policy를 직접 학습하는 방법이다.
 
 - State마다 action value를 저장할 수 없는 이유
-	- 기본 [Bandit]({{ '/concepts/bandit/' | relative_url }})에서는 상태가 없다.
+	- 기본 [Bandit](/concepts/bandit/)에서는 상태가 없다.
 	- 그런데 상태가 생기면 표를 만들기 어렵다.
 		  단순한 상태라면 만들 수는 있지만, 상태가 이미지나 문장이라면 사실상 상태가 무한히 많다. 따라서 모든 $(s, a)$ 조합의 값을 표로 저장할 수 없다.(image, text, prompt 등의 상태인 경우)
 	- 이 경우, 신경망이 행동별 점수를 계산
@@ -27,7 +28,7 @@ source_note: "Policy Gradient.md"
 		  - $\theta$: 신경망 파라미터
 		  - $f_\theta(s, a)$: 상태 s에서 행동 a가 얼마나 좋아보이는 지를 나타내는 점수
 			
-		그런데 점수 자체는 확률이 아니므로 [Softmax]({{ '/concepts/softmax/' | relative_url }})를 적용한다.
+		그런데 점수 자체는 확률이 아니므로 [Softmax](/concepts/softmax/)를 적용한다.
 		$$\pi_\theta(a\vert s) = \frac{e^{f_\theta(s, a)}}{\sum_{a'} e^{f_\theta(s, a')}}$$
 		여기서 $\pi_\theta(a\vert s)$는 상태 s에서 행동 a를 선택할 확률이다.
 		이게 Policy이다.

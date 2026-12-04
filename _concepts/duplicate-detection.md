@@ -6,13 +6,14 @@ tags: [course/csci572, concept/deduplication]
 aliases: [중복 제거, near duplicate detection]
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Duplicate Detection
 
 Exact duplicates can be detected with cryptographic hashes after suitable normalization. Near duplicates require a similarity representation:
 
 - shingles represent local word sequences;
-- [Jaccard Similarity]({{ '/concepts/jaccard-similarity/' | relative_url }}) compares shingle sets;
-- [SimHash and LSH]({{ '/concepts/simhash-and-lsh/' | relative_url }}) turn similarity search into scalable candidate lookup.
+- [Jaccard Similarity](/concepts/jaccard-similarity/) compares shingle sets;
+- [SimHash and LSH](/concepts/simhash-and-lsh/) turn similarity search into scalable candidate lookup.
 
-Deduplication reduces wasted crawling, index size, and redundant results. It sits between [Web Crawling]({{ '/concepts/web-crawling/' | relative_url }}) and [Inverted Index]({{ '/concepts/inverted-index/' | relative_url }}).
+Deduplication reduces wasted crawling, index size, and redundant results. It sits between [Web Crawling](/concepts/web-crawling/) and [Inverted Index](/concepts/inverted-index/).
 

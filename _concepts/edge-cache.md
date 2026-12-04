@@ -4,6 +4,7 @@ permalink: /concepts/edge-cache/
 source_note: "Edge Cache.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 Edge cache는 사용자와 가까운 edge server에 컨텐츠나 HTTP응답을 저장하는 방식
 CND Edge Server
 -> Cache

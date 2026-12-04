@@ -4,6 +4,7 @@ permalink: /concepts/least-squares와-normal-equation/
 source_note: "Least Squares와 Normal Equation.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Least Squares와 Normal Equation
 
 ## 문제

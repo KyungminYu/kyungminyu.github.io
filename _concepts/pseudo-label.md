@@ -4,6 +4,7 @@ permalink: /concepts/pseudo-label/
 source_note: "Pseudo-label.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 ### Pseudo-label이라는 말의 의미
 
 정답 행동을 알려주는 사람이 없으므로, 모델이 직접 뽑은 행동을 임시 정답인 **pseudo-label**처럼 사용합니다.

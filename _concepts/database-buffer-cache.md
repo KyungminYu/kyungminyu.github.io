@@ -4,6 +4,7 @@ permalink: /concepts/database-buffer-cache/
 source_note: "Database Buffer Cache.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 Database Buffer Cache는 데이터베이스가 디스크의 데이털르 메모리에 올려두고 재사용하는 내부 캐시
 
 ```
@@ -64,7 +65,7 @@ UPDATE 실행
 
 DB는 WAL이나 transaction log 등을 사용해 장애가 발생해도 데이터를 복구할 수 있게 합니다.
 
-***[Redis]({{ '/concepts/redis/' | relative_url }})와 차이***
+***[Redis](/concepts/redis/)와 차이***
 
 | 구분     | Database Buffer Cache | Redis             |
 | ------ | --------------------- | ----------------- |

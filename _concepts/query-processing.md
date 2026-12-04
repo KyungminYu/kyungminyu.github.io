@@ -6,9 +6,10 @@ tags: [course/csci572, concept/querying]
 aliases: [질의 처리]
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Query Processing
 
-The query is parsed, normalized through [Text Processing]({{ '/concepts/text-processing/' | relative_url }}), translated into operations over the [Inverted Index]({{ '/concepts/inverted-index/' | relative_url }}), and scored using an [IR model]({{ '/concepts/information-retrieval-models/' | relative_url }}). Positional postings enable phrases and proximity; fields and Boolean operators constrain candidates; ranking weights order them.
+The query is parsed, normalized through [Text Processing](/concepts/text-processing/), translated into operations over the [Inverted Index](/concepts/inverted-index/), and scored using an [IR model](/concepts/information-retrieval-models/). Positional postings enable phrases and proximity; fields and Boolean operators constrain candidates; ranking weights order them.
 
-Query reformulation and vocabulary mismatch connect user intent to the system representation. The final list is assessed by [Search Evaluation]({{ '/concepts/search-evaluation/' | relative_url }}).
+Query reformulation and vocabulary mismatch connect user intent to the system representation. The final list is assessed by [Search Evaluation](/concepts/search-evaluation/).
 

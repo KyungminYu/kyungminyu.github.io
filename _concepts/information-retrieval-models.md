@@ -6,11 +6,12 @@ tags: [course/csci572, concept/retrieval]
 aliases: [IR models, 검색 모델]
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Information Retrieval Models
 
 - Boolean model: exact set logic; transparent but naturally unranked.
-- Vector space model: represents queries and documents as weighted vectors; often uses [TF-IDF and Cosine Similarity]({{ '/concepts/tf-idf-and-cosine-similarity/' | relative_url }}).
+- Vector space model: represents queries and documents as weighted vectors; often uses [TF-IDF and Cosine Similarity](/concepts/tf-idf-and-cosine-similarity/).
 - Probabilistic/language models: rank by estimated relevance or probability of generating the query.
 
-All models consume representations built by [Text Processing]({{ '/concepts/text-processing/' | relative_url }}) and [Inverted Index]({{ '/concepts/inverted-index/' | relative_url }}), then produce rankings measured by [Search Evaluation]({{ '/concepts/search-evaluation/' | relative_url }}).
+All models consume representations built by [Text Processing](/concepts/text-processing/) and [Inverted Index](/concepts/inverted-index/), then produce rankings measured by [Search Evaluation](/concepts/search-evaluation/).
 

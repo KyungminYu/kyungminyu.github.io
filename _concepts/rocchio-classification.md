@@ -6,6 +6,7 @@ tags: [course/csci572, concept/classification]
 aliases: [centroid classifier, Rocchio]
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Rocchio Classification
 
 Rocchio represents each class by the centroid of its labeled document vectors:
@@ -16,4 +17,4 @@ Rocchio represents each class by the centroid of its labeled document vectors:
 
 A new document receives the label of the nearest centroid. For two classes, the perpendicular bisector between centroids is a simple decision boundary; multiple centroids form a Voronoi-style partition.
 
-With [Relevance Feedback]({{ '/concepts/relevance-feedback/' | relative_url }}), the query or prototype moves toward relevant examples and away from non-relevant examples. Rocchio compresses each class into a prototype, unlike [Nearest Neighbor Classification]({{ '/concepts/nearest-neighbor-classification/' | relative_url }}), which retains individual examples.
+With [Relevance Feedback](/concepts/relevance-feedback/), the query or prototype moves toward relevant examples and away from non-relevant examples. Rocchio compresses each class into a prototype, unlike [Nearest Neighbor Classification](/concepts/nearest-neighbor-classification/), which retains individual examples.

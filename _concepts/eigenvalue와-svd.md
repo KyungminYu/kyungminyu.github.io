@@ -4,6 +4,7 @@ permalink: /concepts/eigenvalue와-svd/
 source_note: "Eigenvalue와 SVD.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Eigenvalue와 SVD
 
 ## Eigenvalue

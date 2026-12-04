@@ -4,6 +4,7 @@ permalink: /concepts/gram-matrix와-kernel-matrix/
 source_note: "Gram Matrix와 Kernel Matrix.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Gram Matrix와 Kernel Matrix
 
 ## Gram matrix
@@ -46,5 +47,5 @@ Kernel method는 후자를 explicit feature 없이 계산한다.
 
 ## 연결
 
-[Kernel Method]({{ '/concepts/kernel-method/' | relative_url }}) · [Quadratic Form과 PSD]({{ '/concepts/quadratic-form과-psd/' | relative_url }}) · [행렬 곱과 Shape 추적]({{ '/concepts/행렬-곱과-shape-추적/' | relative_url }})
+[Kernel Method](/concepts/kernel-method/) · [Quadratic Form과 PSD](/concepts/quadratic-form과-psd/) · [행렬 곱과 Shape 추적](/concepts/행렬-곱과-shape-추적/)
 

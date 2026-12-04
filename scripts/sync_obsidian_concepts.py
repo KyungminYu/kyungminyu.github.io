@@ -12,6 +12,7 @@ import fcntl
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import unicodedata
 from pathlib import Path
@@ -88,7 +89,9 @@ def convert_wikilinks(
         suffix = ""
         if anchor_sep and anchor.strip():
             suffix = "#" + slugify(anchor)
-        return f"[{label}]({{{{ '/concepts/{slug}/{suffix}' | relative_url }}}})"
+        # Avoid Liquid filters here: their `|` character breaks Markdown table
+        # parsing when a wikilink appears inside a table cell.
+        return f"[{label}](/concepts/{slug}/{suffix})"
 
     return WIKILINK_RE.sub(replace, text)
 
@@ -158,6 +161,7 @@ def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
             "---",
             GENERATED_MARKER,
             "",
+            "",
         ]
         relative = f"_concepts/{slug}.md"
         outputs[relative] = "\n".join(front_matter) + body.lstrip("\n")
@@ -196,6 +200,11 @@ def main() -> int:
     parser.add_argument("--repo", type=Path, default=DEFAULT_REPO)
     parser.add_argument("--check", action="store_true")
     parser.add_argument(
+        "--publish",
+        action="store_true",
+        help="commit generated concept changes and push them to origin/main",
+    )
+    parser.add_argument(
         "--allow-empty",
         action="store_true",
         help="allow an intentionally empty source folder to remove all generated concepts",
@@ -205,7 +214,31 @@ def main() -> int:
     lock_path.parent.mkdir(parents=True, exist_ok=True)
     with lock_path.open("w") as lock_file:
         fcntl.flock(lock_file, fcntl.LOCK_EX)
-        return sync(args.source, args.repo, args.check, args.allow_empty)
+        result = sync(args.source, args.repo, args.check, args.allow_empty)
+        if result != 0 or args.check or not args.publish:
+            return result
+
+        repo = args.repo.expanduser().resolve()
+        generated_paths = [".concept-sync-manifest.json", "_concepts"]
+        subprocess.run(["git", "add", "--", *generated_paths], cwd=repo, check=True)
+        diff = subprocess.run(
+            ["git", "diff", "--cached", "--quiet", "--", *generated_paths],
+            cwd=repo,
+            check=False,
+        )
+        if diff.returncode == 0:
+            print("PUBLISH: no generated changes to commit")
+            return 0
+        if diff.returncode != 1:
+            return diff.returncode
+        subprocess.run(
+            ["git", "commit", "-m", "Sync Obsidian concepts", "--", *generated_paths],
+            cwd=repo,
+            check=True,
+        )
+        subprocess.run(["git", "push", "origin", "main"], cwd=repo, check=True)
+        print("PUBLISH: pushed generated concepts to origin/main")
+        return 0
 
 
 if __name__ == "__main__":

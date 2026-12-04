@@ -4,6 +4,7 @@ permalink: /concepts/differential-privacy/
 source_note: "Differential Privacy.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Differential Privacy
 
 ## Why DP is required
@@ -86,4 +87,4 @@ $$
 
 ## 연결
 
-[데이터 분할과 평가 누수]({{ '/concepts/데이터-분할과-평가-누수/' | relative_url }}) · [통계적 추론]({{ '/concepts/통계적-추론/' | relative_url }})
+[데이터 분할과 평가 누수](/concepts/데이터-분할과-평가-누수/) · [통계적 추론](/concepts/통계적-추론/)

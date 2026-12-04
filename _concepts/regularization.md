@@ -4,6 +4,7 @@ permalink: /concepts/regularization/
 source_note: "Regularization.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Regularization
 
 Empirical risk에 model complexity penalty를 추가한다.
@@ -33,7 +34,7 @@ $\lambda$는 training loss만 보고 정하지 않고 validation set으로 선�
 
 ## 연결
 
-[Bias-Variance Tradeoff]({{ '/concepts/bias-variance-tradeoff/' | relative_url }}) · [Kernel Method]({{ '/concepts/kernel-method/' | relative_url }}) · [Support Vector Machine]({{ '/concepts/support-vector-machine/' | relative_url }})
+[Bias-Variance Tradeoff](/concepts/bias-variance-tradeoff/) · [Kernel Method](/concepts/kernel-method/) · [Support Vector Machine](/concepts/support-vector-machine/)
 
 ## 근거
 

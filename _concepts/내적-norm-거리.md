@@ -4,6 +4,7 @@ permalink: /concepts/내적-norm-거리/
 source_note: "내적 Norm 거리.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # 내적, Norm, 거리
 
 ## Inner product

@@ -4,7 +4,8 @@ permalink: /concepts/rest-vs-rpc/
 source_note: "REST vs RPC.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
-| 구분          | [REST]({{ '/concepts/rest/' | relative_url }})                                  | [RPC]({{ '/concepts/rpc/' | relative_url }}) (gRPC, JSON-RPC 등)                              |
+
+| 구분          | [REST](/concepts/rest/)                                  | [RPC](/concepts/rpc/) (gRPC, JSON-RPC 등)                              |
 | ----------- | ----------------------------------------- | ------------------------------------------------------- |
 | 설계 중심       | 리소스(명사) 중심 — "무엇을 다룰 것인가"                 | 액션/함수(동사) 중심 — "무슨 작업을 실행할 것인가"                         |
 | 엔드포인트 형태    | 자원 경로 표현 (예: /orders/123)                 | 작업명·함수명 포함 (예: /cancelOrder, /OrderService/CancelOrder) |

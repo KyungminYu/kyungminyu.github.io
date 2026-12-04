@@ -4,6 +4,7 @@ permalink: /concepts/memcached/
 source_note: "Memcached.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 **Memcached**는 데이터를 메모리에 `key → value` 형태로 저장하는 단순한 **분산 인메모리 캐시 시스템**입니다.
 
 ```

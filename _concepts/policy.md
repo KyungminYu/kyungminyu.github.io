@@ -4,6 +4,7 @@ permalink: /concepts/policy/
 source_note: "Policy.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 **Policy(정책)는 강화학습에서
 
 > **현재 상태 \(s\)를 보고 어떤 행동 \(a\)을 선택할지 정하는 규칙**

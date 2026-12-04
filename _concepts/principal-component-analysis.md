@@ -4,6 +4,7 @@ permalink: /concepts/principal-component-analysis/
 source_note: "Principal Component Analysis.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Principal Component Analysis
 
 PCA는 centered data를 variance가 가장 큰 orthogonal direction으로 projection하는 unsupervised dimensionality-reduction 방법이다.
@@ -26,5 +27,5 @@ $$
 
 시험에서는 centering의 필요성, eigenvector 유도, explained variance, projection/reconstruction 계산을 함께 묻기 쉽다.
 
-관련: CSCI 567 - Lecture 06 - Unsupervised Learning and Exam Review, [Eigenvalue와 SVD]({{ '/concepts/eigenvalue와-svd/' | relative_url }}), [부분공간 Span 직교 Projection]({{ '/concepts/부분공간-span-직교-projection/' | relative_url }})
+관련: CSCI 567 - Lecture 06 - Unsupervised Learning and Exam Review, [Eigenvalue와 SVD](/concepts/eigenvalue와-svd/), [부분공간 Span 직교 Projection](/concepts/부분공간-span-직교-projection/)
 

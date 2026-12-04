@@ -4,6 +4,7 @@ permalink: /concepts/convexity/
 source_note: "Convexity.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 함수 (f)가 convex이면 임의의 (x,y)와 $t\in[0,1]$에 대해
 
 $$f(tx+(1-t)y)\le tf(x)+(1-t)f(y).$$
@@ -25,7 +26,7 @@ Convexity는 optimization landscape에 관한 성질이지 generalization 보장
 
 ## 연결
 
-[Gradient Descent와 SGD]({{ '/concepts/gradient-descent와-sgd/' | relative_url }}) · [손실 함수와 마진]({{ '/concepts/손실-함수와-마진/' | relative_url }})
+[Gradient Descent와 SGD](/concepts/gradient-descent와-sgd/) · [손실 함수와 마진](/concepts/손실-함수와-마진/)
 
 ## 근거
 

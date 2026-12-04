@@ -4,6 +4,7 @@ permalink: /concepts/rank-inverse-pseudoinverse/
 source_note: "Rank Inverse Pseudoinverse.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Rank, Inverse, Pseudoinverse
 
 ## Rank
@@ -41,9 +42,4 @@ $$X^+=\left(X^\top X\right)^{-1}X^\top.$$
 $$X(w_0+v)=y.$$
 
 따라서 overparameterized system에서는 여러 interpolation solution이 존재할 수 있다. 0에서 시작한 GD가 minimum-norm solution을 선택한다는 implicit bias와 연결된다.
-
-## 시험 체크
-
-- [ ] (n,d,rank)로 inverse 존재 가능성을 판단할 수 있다.
-- [ ] null-space direction이 prediction을 바꾸지 않는 이유를 설명할 수 있다.
 

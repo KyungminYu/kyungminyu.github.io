@@ -4,6 +4,7 @@ permalink: /concepts/kernel-method/
 source_note: "Kernel Method.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Kernel Method
 
 ## Kernel trick
@@ -33,7 +34,7 @@ f(x)=\sum_i\alpha_i k(x_i,x).$$
 
 ## 연결
 
-[선형 모델]({{ '/concepts/선형-모델/' | relative_url }}) · [Regularization]({{ '/concepts/regularization/' | relative_url }}) · [Support Vector Machine]({{ '/concepts/support-vector-machine/' | relative_url }})
+[선형 모델](/concepts/선형-모델/) · [Regularization](/concepts/regularization/) · [Support Vector Machine](/concepts/support-vector-machine/)
 
 ## 근거
 

@@ -4,6 +4,7 @@ permalink: /concepts/gradient-descent와-sgd/
 source_note: "Gradient Descent와 SGD.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Gradient Descent와 SGD
 
 ## Gradient Descent
@@ -31,7 +32,7 @@ Objective가 같은 해를 여러 개 허용해도 initialization과 update traj
 
 ## 연결
 
-[Convexity]({{ '/concepts/convexity/' | relative_url }}) · [Empirical Risk Minimization]({{ '/concepts/empirical-risk-minimization/' | relative_url }}) · [Regularization]({{ '/concepts/regularization/' | relative_url }})
+[Convexity](/concepts/convexity/) · [Empirical Risk Minimization](/concepts/empirical-risk-minimization/) · [Regularization](/concepts/regularization/)
 
 ## 근거
 

@@ -6,11 +6,12 @@ tags: [course/csci572, concept/video-search]
 aliases: [YouTube search, video retrieval]
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Video Search and Recommendation
 
 Video retrieval combines title, description, transcript, entities, visual/audio features, creator/channel metadata, engagement, freshness, and policy signals. Search responds to an explicit query; recommendation predicts what a user may want next. Both require ranking, but optimize different contexts and feedback loops.
 
-Connections: [Text Processing]({{ '/concepts/text-processing/' | relative_url }}), [Query Processing]({{ '/concepts/query-processing/' | relative_url }}), [Search Evaluation]({{ '/concepts/search-evaluation/' | relative_url }}), [Information Retrieval Models]({{ '/concepts/information-retrieval-models/' | relative_url }}).
+Connections: [Text Processing](/concepts/text-processing/), [Query Processing](/concepts/query-processing/), [Search Evaluation](/concepts/search-evaluation/), [Information Retrieval Models](/concepts/information-retrieval-models/).
 
 Back: Week 5 - Index Construction and Video Search
 

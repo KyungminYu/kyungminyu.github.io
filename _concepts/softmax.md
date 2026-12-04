@@ -4,6 +4,7 @@ permalink: /concepts/softmax/
 source_note: "Softmax.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 Softmax는 여러개의 점수를 합이 1인 확률 분포로 바꾸는 함수이다.
 
 특징
@@ -12,7 +13,7 @@ Softmax는 여러개의 점수를 합이 1인 확률 분포로 바꾸는 함수�
 - 원래 점수가 높을 수록 더 높은 확률을 가진다
 - 점수차이를 지수 $e^z$가 강조한다.
 
-[Policy Gradient]({{ '/concepts/policy-gradient/' | relative_url }})에서는
+[Policy Gradient](/concepts/policy-gradient/)에서는
 $$\pi_\theta(a\mid s) = \frac{e^{f_\theta(s,a)}} {\sum_{a'}e^{f_\theta(s,a')}} $$
 
 로 사용

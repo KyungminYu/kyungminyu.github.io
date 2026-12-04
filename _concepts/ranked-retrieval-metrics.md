@@ -6,6 +6,7 @@ tags: [course/csci572, concept/evaluation]
 aliases: [AP, MAP, DCG, NDCG]
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Ranked Retrieval Metrics
 
 - Precision@k: relevance density in the first k results.
@@ -14,5 +15,5 @@ aliases: [AP, MAP, DCG, NDCG]
 - DCG: discounts gain at lower ranks.
 - NDCG: divides DCG by the ideal ranking, supporting graded relevance and cross-query comparison.
 
-These extend [Precision and Recall]({{ '/concepts/precision-and-recall/' | relative_url }}) by valuing result order. They evaluate rankings produced by [TF-IDF and Cosine Similarity]({{ '/concepts/tf-idf-and-cosine-similarity/' | relative_url }}) and other [Information Retrieval Models]({{ '/concepts/information-retrieval-models/' | relative_url }}).
+These extend [Precision and Recall](/concepts/precision-and-recall/) by valuing result order. They evaluate rankings produced by [TF-IDF and Cosine Similarity](/concepts/tf-idf-and-cosine-similarity/) and other [Information Retrieval Models](/concepts/information-retrieval-models/).
 

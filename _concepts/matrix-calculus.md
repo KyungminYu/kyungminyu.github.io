@@ -4,6 +4,7 @@ permalink: /concepts/matrix-calculus/
 source_note: "Matrix Calculus.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 # Matrix Calculus
 
 ## 시험 범위 핵심 공식

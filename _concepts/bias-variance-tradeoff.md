@@ -4,6 +4,7 @@ permalink: /concepts/bias-variance-tradeoff/
 source_note: "Bias-Variance Tradeoff.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
 Squared error에서 expected prediction error를 다음처럼 분해한다.
 
 $$\text{error}=\text{noise}+\text{bias}^2+\text{variance}.$$
@@ -23,7 +24,7 @@ $$\text{error}=\text{noise}+\text{bias}^2+\text{variance}.$$
 
 ## 연결
 
-[Regularization]({{ '/concepts/regularization/' | relative_url }}) · [일반화와 모델 평가]({{ '/concepts/일반화와-모델-평가/' | relative_url }})
+[Regularization](/concepts/regularization/) · [일반화와 모델 평가](/concepts/일반화와-모델-평가/)
 
 ## 근거
 

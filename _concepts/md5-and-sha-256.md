@@ -4,7 +4,8 @@ permalink: /concepts/md5-and-sha-256/
 source_note: "MD5 and SHA 256.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
-| 비교 항목        | [MD5]({{ '/concepts/md5/' | relative_url }})                | [SHA 256]({{ '/concepts/sha-256/' | relative_url }})            |
+
+| 비교 항목        | [MD5](/concepts/md5/)                | [SHA 256](/concepts/sha-256/)            |
 | ------------ | ---------------------- | ---------------------- |
 | 출력 크기        | 128비트 (16진수 32자)       | 256비트 (16진수 64자)       |
 | 연산 속도        | 매우 빠름                  | 빠름 (MD5보다는 느림)         |
