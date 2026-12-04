@@ -3,7 +3,7 @@ title: "내적 Norm 거리"
 permalink: /concepts/내적-norm-거리/
 source_note: "내적 Norm 거리.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # 내적, Norm, 거리
 
 ## Inner product

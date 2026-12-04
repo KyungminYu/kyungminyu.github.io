@@ -3,7 +3,7 @@ title: "Local Cache"
 permalink: /concepts/local-cache/
 source_note: "Local Cache.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Local Cache는 **애플리케이션 프로세스 자신의 메모리에 데이터를 저장하는 캐시**입니다.
 
 구조:

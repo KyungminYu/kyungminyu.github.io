@@ -5,7 +5,7 @@ source_note: "Ranked Retrieval Metrics.md"
 tags: [course/csci572, concept/evaluation]
 aliases: [AP, MAP, DCG, NDCG]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Ranked Retrieval Metrics
 
 - Precision@k: relevance density in the first k results.

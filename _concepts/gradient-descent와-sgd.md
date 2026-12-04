@@ -3,7 +3,7 @@ title: "Gradient Descent와 SGD"
 permalink: /concepts/gradient-descent와-sgd/
 source_note: "Gradient Descent와 SGD.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Gradient Descent와 SGD
 
 ## Gradient Descent

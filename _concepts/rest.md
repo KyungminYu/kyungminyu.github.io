@@ -3,7 +3,7 @@ title: "REST"
 permalink: /concepts/rest/
 source_note: "REST.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 REST(Representational State Transfer)는 웹의 장점을 최대한 활용하기 위해 만들어진 아키텍처 스타일(설계원칙)이다. 특정 기술이나 라이브러리가 아니라 "웹상의 모든 자원에  고유한 주소를 부여하고 HTTP 표준 메서드 만으로 데이터를 주고 받자는 약속"
 
 - **REST의 3가지 요소**

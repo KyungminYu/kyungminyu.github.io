@@ -3,7 +3,7 @@ title: "Gram Matrix와 Kernel Matrix"
 permalink: /concepts/gram-matrix와-kernel-matrix/
 source_note: "Gram Matrix와 Kernel Matrix.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Gram Matrix와 Kernel Matrix
 
 ## Gram matrix

@@ -5,7 +5,7 @@ source_note: "Search Engine Advertising.md"
 tags: [course/csci572, concept/advertising]
 aliases: [SEA, sponsored search]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Search Engine Advertising
 
 Search engine advertising matches a query and user context to eligible ads, then runs an auction to select and order sponsored results. Ranking cannot depend on bid alone: relevance and quality protect user experience and the long-term value of the marketplace.

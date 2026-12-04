@@ -5,7 +5,7 @@ source_note: "Rocchio Classification.md"
 tags: [course/csci572, concept/classification]
 aliases: [centroid classifier, Rocchio]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Rocchio Classification
 
 Rocchio represents each class by the centroid of its labeled document vectors:

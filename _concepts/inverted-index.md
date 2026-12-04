@@ -5,7 +5,7 @@ source_note: "Inverted Index.md"
 tags: [course/csci572, concept/indexing]
 aliases: [역색인]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Inverted Index
 
 An inverted index maps each term to a postings list. A posting can store document ID, term frequency, positions, and field information. The dictionary supports term lookup; postings support Boolean intersection, phrase matching, and ranked scoring.

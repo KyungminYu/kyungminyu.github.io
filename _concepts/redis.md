@@ -3,7 +3,7 @@ title: "Redis"
 permalink: /concepts/redis/
 source_note: "Redis.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Redis는 데이터를 주로 메모리에 저장하여 매우 빠르게 읽고 쓸 수 있는 **인메모리 데이터 저장소**이다.
 
 ```

@@ -3,7 +3,7 @@ title: "부분공간 Span 직교 Projection"
 permalink: /concepts/부분공간-span-직교-projection/
 source_note: "부분공간 Span 직교 Projection.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # 부분공간, Span, 직교, Projection
 
 ## Span과 column space

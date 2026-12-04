@@ -4,7 +4,7 @@ permalink: /concepts/jaccard-similarity/
 source_note: "Jaccard Similarity.md"
 tags: [course/csci572, concept/similarity]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Jaccard Similarity
 
 For sets A and B: `J(A,B) = |A intersect B| / |A union B|`.

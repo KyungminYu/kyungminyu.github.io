@@ -22,7 +22,7 @@ DEFAULT_SOURCE = (
     / "Library/Mobile Documents/iCloud~md~obsidian/Documents/Note taking/20. Concept"
 )
 DEFAULT_REPO = Path(__file__).resolve().parents[1]
-GENERATED_MARKER = "# Generated from the private Obsidian vault. Do not edit here."
+GENERATED_MARKER = "<!-- Generated concept. Do not edit this copy. -->"
 WIKILINK_RE = re.compile(r"(!?)\[\[([^\]]+)\]\]")
 
 

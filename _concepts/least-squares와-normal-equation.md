@@ -3,7 +3,7 @@ title: "Least Squares와 Normal Equation"
 permalink: /concepts/least-squares와-normal-equation/
 source_note: "Least Squares와 Normal Equation.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Least Squares와 Normal Equation
 
 ## 문제

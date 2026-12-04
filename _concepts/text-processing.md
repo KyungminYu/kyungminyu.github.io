@@ -5,7 +5,7 @@ source_note: "Text Processing.md"
 tags: [course/csci572, concept/text-processing]
 aliases: [텍스트 처리]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Text Processing
 
 Typical stages include character decoding, tokenization, case and Unicode normalization, stop-word policy, stemming or lemmatization, and handling numbers, punctuation, compounds, and languages. The same compatible transformations must be applied to documents and queries.

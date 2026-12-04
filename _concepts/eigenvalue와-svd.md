@@ -3,7 +3,7 @@ title: "Eigenvalue와 SVD"
 permalink: /concepts/eigenvalue와-svd/
 source_note: "Eigenvalue와 SVD.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Eigenvalue와 SVD
 
 ## Eigenvalue

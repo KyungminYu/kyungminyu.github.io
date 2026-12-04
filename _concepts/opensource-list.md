@@ -3,7 +3,7 @@ title: "OpenSource List"
 permalink: /concepts/opensource-list/
 source_note: "OpenSource List.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 | 분야              | 프로젝트                                                       | 핵심 기능                                                                                                                     |
 | --------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 | **에이전트 실행**     | **[LangGraph](https://github.com/langchain-ai/langgraph)** | 작업 분기·반복, 상태 저장, 실패 후 재개, 사람의 승인 등을 구성. ([GitHub][1])                                                                     |

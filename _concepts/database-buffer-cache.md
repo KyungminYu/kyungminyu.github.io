@@ -3,7 +3,7 @@ title: "Database Buffer Cache"
 permalink: /concepts/database-buffer-cache/
 source_note: "Database Buffer Cache.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Database Buffer Cache는 데이터베이스가 디스크의 데이털르 메모리에 올려두고 재사용하는 내부 캐시
 
 ```

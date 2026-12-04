@@ -3,7 +3,7 @@ title: "Quadratic Form과 PSD"
 permalink: /concepts/quadratic-form과-psd/
 source_note: "Quadratic Form과 PSD.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Quadratic Form과 PSD
 
 ## Quadratic form

@@ -5,7 +5,7 @@ source_note: "SimHash and LSH.md"
 tags: [course/csci572, concept/similarity]
 aliases: [SimHash, Locality-Sensitive Hashing, LSH]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # SimHash and LSH
 
 SimHash creates a compact fingerprint such that similar feature-weight vectors tend to have small Hamming distance. Locality-sensitive hashing partitions or hashes signatures so likely neighbors become candidates before exact comparison.

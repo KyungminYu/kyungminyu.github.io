@@ -3,7 +3,7 @@ title: "Softmax"
 permalink: /concepts/softmax/
 source_note: "Softmax.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Softmax는 여러개의 점수를 합이 1인 확률 분포로 바꾸는 함수이다.
 
 특징

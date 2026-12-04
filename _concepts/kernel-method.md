@@ -3,7 +3,7 @@ title: "Kernel Method"
 permalink: /concepts/kernel-method/
 source_note: "Kernel Method.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Kernel Method
 
 ## Kernel trick

@@ -3,7 +3,7 @@ title: "Constrained Optimization과 Projected Gradient Descent"
 permalink: /concepts/constrained-optimization과-projected-gradient-descent/
 source_note: "Constrained Optimization과 Projected Gradient Descent.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 ## Constrained problem
 
 $$

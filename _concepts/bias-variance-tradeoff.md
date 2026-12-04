@@ -3,7 +3,7 @@ title: "Bias-Variance Tradeoff"
 permalink: /concepts/bias-variance-tradeoff/
 source_note: "Bias-Variance Tradeoff.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Squared error에서 expected prediction error를 다음처럼 분해한다.
 
 $$\text{error}=\text{noise}+\text{bias}^2+\text{variance}.$$

@@ -5,7 +5,7 @@ source_note: "Boolean and Advanced Search.md"
 tags: [course/csci572, concept/querying]
 aliases: [Boolean retrieval, Advanced search operators]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Boolean and Advanced Search
 
 Boolean retrieval treats the postings for each term as a set: `AND` is intersection, `OR` is union, and exclusion removes a set. Exact phrases additionally require ordered, adjacent positions in a positional [Inverted Index]({{ '/concepts/inverted-index/' | relative_url }}).

@@ -3,7 +3,7 @@ title: "Rank Inverse Pseudoinverse"
 permalink: /concepts/rank-inverse-pseudoinverse/
 source_note: "Rank Inverse Pseudoinverse.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Rank, Inverse, Pseudoinverse
 
 ## Rank

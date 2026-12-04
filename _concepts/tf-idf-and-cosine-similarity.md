@@ -5,7 +5,7 @@ source_note: "TF-IDF and Cosine Similarity.md"
 tags: [course/csci572, concept/ranking]
 aliases: [TF-IDF, cosine similarity]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # TF-IDF and Cosine Similarity
 
 Term frequency captures importance within a document. Inverse document frequency downweights collection-wide common terms: `idf(t) = log(N / df(t))`. Their product yields a sparse document vector. Cosine similarity compares query and document direction while reducing the effect of document length.

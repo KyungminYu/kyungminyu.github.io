@@ -5,7 +5,7 @@ source_note: "Standing Query.md"
 tags: [course/csci572, concept/classification]
 aliases: [persistent query, 상시 질의]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Standing Query
 
 A standing query is stored and repeatedly applied to newly arriving documents. This reverses ordinary retrieval: instead of a new query searching a fixed collection, a fixed query classifies each new document.

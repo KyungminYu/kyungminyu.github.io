@@ -3,7 +3,7 @@ title: "Regularization"
 permalink: /concepts/regularization/
 source_note: "Regularization.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Regularization
 
 Empirical risk에 model complexity penalty를 추가한다.

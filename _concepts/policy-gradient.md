@@ -3,7 +3,7 @@ title: "Policy Gradient"
 permalink: /concepts/policy-gradient/
 source_note: "Policy Gradient.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 - [Policy]({{ '/concepts/policy/' | relative_url }}) Gradient가 필요한 이유
   - 기존 value-based 방법은 각 행동의 가치 $Q(s,a)$를 학습한 후, 가장 가치가 높은 행동을 선택한다.
   - 하지만 행동의 가치를 각각 계산하는 대신, 상태 $s$에서 어떤 행동을 선택할지 나타내는 확률분포 $\pi_\theta(a\mid s)$를 직접 학습할 수도 있다.

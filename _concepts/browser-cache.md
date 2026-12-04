@@ -3,7 +3,7 @@ title: "Browser Cache"
 permalink: /concepts/browser-cache/
 source_note: "Browser Cache.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 사용자 브라우저나 기기에 저장된다 
 User device -> Browser cache
 

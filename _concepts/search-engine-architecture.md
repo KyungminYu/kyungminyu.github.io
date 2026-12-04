@@ -5,7 +5,7 @@ source_note: "Search Engine Architecture.md"
 tags: [course/csci572, concept/search-engine]
 aliases: [검색 엔진 구조]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Search Engine Architecture
 
 `Web -> crawler -> parser -> deduplication -> index -> query processing -> ranking -> results`

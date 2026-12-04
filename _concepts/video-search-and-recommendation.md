@@ -5,7 +5,7 @@ source_note: "Video Search and Recommendation.md"
 tags: [course/csci572, concept/video-search]
 aliases: [YouTube search, video retrieval]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Video Search and Recommendation
 
 Video retrieval combines title, description, transcript, entities, visual/audio features, creator/channel metadata, engagement, freshness, and policy signals. Search responds to an explicit query; recommendation predicts what a user may want next. Both require ranking, but optimize different contexts and feedback loops.

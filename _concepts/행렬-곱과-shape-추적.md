@@ -3,7 +3,7 @@ title: "행렬 곱과 Shape 추적"
 permalink: /concepts/행렬-곱과-shape-추적/
 source_note: "행렬 곱과 Shape 추적.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # 행렬 곱과 Shape 추적
 
 ## 핵심 규칙

@@ -3,7 +3,7 @@ title: "AB Test"
 permalink: /concepts/ab-test/
 source_note: "AB Test.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # A/B 테스트
 
 **두 가지 버전 중 어떤 것이 더 성과가 좋은지 실제 사용자 반응으로 비교하는 실험.**

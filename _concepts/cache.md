@@ -3,7 +3,7 @@ title: "Cache"
 permalink: /concepts/cache/
 source_note: "Cache.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 | 캐시 종류                                            | 위치                  | 구현 예시                                        | 주로 캐싱하는 것            | 장점                           | 주요 단점                           |
 | ------------------------------------------------ | ------------------- | -------------------------------------------- | -------------------- | ---------------------------- | ------------------------------- |
 | [Browser Cache]({{ '/concepts/browser-cache/' | relative_url }})                 | 사용자 기기              | Chrome·Safari HTTP Cache                     | 이미지, JS, HTTP 응답     | 서버 요청 자체를 제거                 | 서버가 즉시 제어하기 어려움                 |

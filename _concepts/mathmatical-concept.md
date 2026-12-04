@@ -3,7 +3,7 @@ title: "Mathmatical Concept"
 permalink: /concepts/mathmatical-concept/
 source_note: "Mathmatical Concept.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Mathmatical Concept
 
 > [!important] 시험 대비용 사용법

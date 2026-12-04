@@ -3,7 +3,7 @@ title: "Differential Privacy"
 permalink: /concepts/differential-privacy/
 source_note: "Differential Privacy.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Differential Privacy
 
 ## Why DP is required

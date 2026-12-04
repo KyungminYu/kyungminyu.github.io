@@ -5,7 +5,7 @@ source_note: "Nearest Neighbor Classification.md"
 tags: [course/csci572, concept/classification]
 aliases: [k-NN, K nearest neighbors]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Nearest Neighbor Classification
 
 1-NN labels a new vector with the class of its closest labeled example. k-NN uses a majority vote among the closest \(k\) examples, reducing sensitivity to one mislabeled point; odd \(k\) helps avoid binary ties.

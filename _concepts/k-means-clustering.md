@@ -3,7 +3,7 @@ title: "K-means Clustering"
 permalink: /concepts/k-means-clustering/
 source_note: "K-means Clustering.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # K-means Clustering
 
 K-means는 data를 $K$개의 centroid로 압축하며 within-cluster squared distance를 최소화한다.

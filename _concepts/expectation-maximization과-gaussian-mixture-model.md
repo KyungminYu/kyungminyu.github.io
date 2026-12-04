@@ -3,7 +3,7 @@ title: "Expectation-Maximization과 Gaussian Mixture Model"
 permalink: /concepts/expectation-maximization과-gaussian-mixture-model/
 source_note: "Expectation-Maximization과 Gaussian Mixture Model.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 EM은 latent variable posterior를 추론하는 E-step과, 그 posterior 아래 expected complete-data log-likelihood를 최대화하는 M-step을 번갈아 수행한다.
 
 $$

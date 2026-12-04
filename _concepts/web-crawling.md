@@ -5,7 +5,7 @@ source_note: "Web Crawling.md"
 tags: [course/csci572, concept/crawling]
 aliases: [웹 크롤링]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Web Crawling
 
 A crawler repeatedly selects a URL from the frontier, checks policy and politeness, fetches content, parses links, normalizes newly found URLs, and schedules them. Important goals are coverage, freshness, priority, robustness, and distributed coordination.

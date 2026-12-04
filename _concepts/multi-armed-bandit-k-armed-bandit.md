@@ -3,7 +3,7 @@ title: "Multi-Armed bandit - K-armed bandit"
 permalink: /concepts/multi-armed-bandit-k-armed-bandit/
 source_note: "Multi-Armed bandit - K-armed bandit.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 ## 정의
 
 **K-Armed Bandit**은 실제 평균 보상을 모르는 $K$개의 arm(action) 중 하나를 반복해서 선택하면서, 가장 높은 평균 보상을 주는 arm을 찾는 문제이다.

@@ -3,7 +3,7 @@ title: "Support Vector Machine"
 permalink: /concepts/support-vector-machine/
 source_note: "Support Vector Machine.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 ## Hard margin
 
 $$\min_{w,b}\frac12\|w\|_2^2

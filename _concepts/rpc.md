@@ -3,7 +3,7 @@ title: "RPC"
 permalink: /concepts/rpc/
 source_note: "RPC.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 RPC(Remote Procedure Call, 원격 프로시저 호출)는 네트워크로 떨어진 다른 서버에 있는 함수(프로시저)를 마치 내 코드 안에 있는 로컬 함수처럼 직접 호출해서 실행하는 통신 패러다임이다.
 
 [REST]({{ '/concepts/rest/' | relative_url }})가 어떤 주소(URI)의 데이터에 무슨 행위(HTTP 메서드)를 할까를 고민한다면, RPC는 저쪽 서버에 있는 A라는 함수를 실행하고, 그 결과값만 받아오자라는 프로그래밍 방식에 뿌리를 두고 있음

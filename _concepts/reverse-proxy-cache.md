@@ -3,7 +3,7 @@ title: "Reverse Proxy Cache"
 permalink: /concepts/reverse-proxy-cache/
 source_note: "Reverse Proxy Cache.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Reverse Proxy Cache는 애플리케이션 서버 앞에 위치한 Reverse Proxy가 HTTP 응답을 저장했다가 동일한 요청에 대신 응답하는 캐시
 
 **기본 구조**

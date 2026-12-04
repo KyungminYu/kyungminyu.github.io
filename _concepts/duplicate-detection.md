@@ -5,7 +5,7 @@ source_note: "Duplicate Detection.md"
 tags: [course/csci572, concept/deduplication]
 aliases: [중복 제거, near duplicate detection]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Duplicate Detection
 
 Exact duplicates can be detected with cryptographic hashes after suitable normalization. Near duplicates require a similarity representation:

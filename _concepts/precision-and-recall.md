@@ -4,7 +4,7 @@ permalink: /concepts/precision-and-recall/
 source_note: "Precision and Recall.md"
 tags: [course/csci572, concept/evaluation]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Precision and Recall
 
 - Precision = relevant retrieved / all retrieved

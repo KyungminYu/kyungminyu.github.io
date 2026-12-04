@@ -3,7 +3,7 @@ title: "CDN"
 permalink: /concepts/cdn/
 source_note: "CDN.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 CDN(Content Delivery Network)은 전 세계 여러 지역에 배치된 서버 네트워크이다.
 
 User -> 가까운 CDN 서버 -> Original Server

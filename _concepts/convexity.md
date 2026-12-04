@@ -3,7 +3,7 @@ title: "Convexity"
 permalink: /concepts/convexity/
 source_note: "Convexity.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 함수 (f)가 convex이면 임의의 (x,y)와 $t\in[0,1]$에 대해
 
 $$f(tx+(1-t)y)\le tf(x)+(1-t)f(y).$$

@@ -5,7 +5,7 @@ source_note: "MapReduce.md"
 tags: [course/csci572, concept/distributed-processing]
 aliases: [Map Reduce]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # MapReduce
 
 MapReduce processes large collections by applying a `map` function independently to input records, grouping intermediate key-value pairs by key during shuffle, and applying `reduce` to each grouped key.

@@ -5,7 +5,7 @@ source_note: "Information Retrieval Models.md"
 tags: [course/csci572, concept/retrieval]
 aliases: [IR models, 검색 모델]
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Information Retrieval Models
 
 - Boolean model: exact set logic; transparent but naturally unranked.

@@ -3,7 +3,7 @@ title: "Bandit"
 permalink: /concepts/bandit/
 source_note: "Bandit.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 Bandit은 여러 행동중 하나를 골라 보상을 받는 가장 단순한 의사결정 문제를 말한다.
 
 이름은 카지노의 슬롯머신(One-armed bandit)에서 왔다.

@@ -3,7 +3,7 @@ title: "Base64, Base62"
 permalink: /concepts/base64,-base62/
 source_note: "Base64, Base62.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 ## 개념적 차이
 Base64는 임의의 바이너리 데이터(이미지, 암호화 키 등)를 텍스트로 안전하게 전송하기 위한 데이터 인코딩 표준(RFC 4648)이고, Base62는 숫자나 고유 ID를 짧고 URL에 안전한 문자열로 압축 표현하기 위한 진법 변환(62진수) 방식입니다.
 

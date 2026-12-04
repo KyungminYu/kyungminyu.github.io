@@ -3,7 +3,7 @@ title: "REST vs RPC"
 permalink: /concepts/rest-vs-rpc/
 source_note: "REST vs RPC.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 | 구분          | [REST]({{ '/concepts/rest/' | relative_url }})                                  | [RPC]({{ '/concepts/rpc/' | relative_url }}) (gRPC, JSON-RPC 등)                              |
 | ----------- | ----------------------------------------- | ------------------------------------------------------- |
 | 설계 중심       | 리소스(명사) 중심 — "무엇을 다룰 것인가"                 | 액션/함수(동사) 중심 — "무슨 작업을 실행할 것인가"                         |

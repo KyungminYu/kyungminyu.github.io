@@ -3,7 +3,7 @@ title: "Empirical Risk Minimization"
 permalink: /concepts/empirical-risk-minimization/
 source_note: "Empirical Risk Minimization.md"
 ---
-# Generated from the private Obsidian vault. Do not edit here.
+<!-- Generated concept. Do not edit this copy. -->
 # Empirical Risk Minimization
 
 Training sample에서 평균 loss가 가장 작은 parameter를 선택한다.
