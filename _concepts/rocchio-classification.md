@@ -7,7 +7,7 @@ aliases: [centroid classifier, Rocchio]
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
-# Rocchio Classification
+# ≈
 
 Rocchio represents each class by the centroid of its labeled document vectors:
 
