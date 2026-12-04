@@ -7,8 +7,6 @@ aliases: [centroid classifier, Rocchio]
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
-# ≈
-
 Rocchio represents each class by the centroid of its labeled document vectors:
 
 $$\vec{\mu}_c=\frac{1}{|D_c|}\sum_{\vec d\in D_c}\vec d$$
