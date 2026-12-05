@@ -32,7 +32,7 @@ minima:
       url: "https://github.com/KyungminYu"
     - title: LinkedIn
       icon: linkedin
-      url: "https://www.linkedin.com/in/kyungmin-yu-62b360154/"
+      url: "https://www.linkedin.com/in/kyungminyu/"
 
 exclude:
   - README.md
