@@ -5,8 +5,6 @@ source_note: "Principal Component Analysis.md"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
-# Principal Component Analysis
-
 PCA는 centered data를 variance가 가장 큰 orthogonal direction으로 projection하는 unsupervised dimensionality-reduction 방법이다.
 
 $$
