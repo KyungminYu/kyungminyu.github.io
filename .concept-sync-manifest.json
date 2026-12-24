@@ -2,7 +2,7 @@
   "files": [
     "_concepts/ab-test.md",
     "_concepts/ablation.md",
-    "_concepts/aho-corasic.md",
+    "_concepts/ahocorasick.md",
     "_concepts/backpropagation.md",
     "_concepts/bandit.md",
     "_concepts/base64,-base62.md",
