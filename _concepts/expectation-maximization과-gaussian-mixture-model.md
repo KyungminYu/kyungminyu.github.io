@@ -24,5 +24,5 @@ M-step은 responsibility-weighted mixing weight, mean, covariance를 구한다. 
 
 K-means는 equal mixing weight, fixed spherical covariance, hard assignment를 사용하는 restricted GMM으로 이해할 수 있다.
 
-관련: CSCI 567 - Lecture 06 - Unsupervised Learning and Exam Review, [K-means Clustering](/concepts/k-means-clustering/)
+관련: CSCI 567 - Lecture 06 - Unsupervised Learning and Exam Review, [Algorithm/K-means Clustering](/concepts/k-means-clustering/)
 
