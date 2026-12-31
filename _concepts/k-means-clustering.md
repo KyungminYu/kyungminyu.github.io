@@ -25,5 +25,5 @@ $$
 
 시험에서는 squared distance table, centroid update, convergence 판단, final objective를 손으로 계산하는 연습이 최우선이다.
 
-관련: CSCI 567 - Lecture 06 - Unsupervised Learning and Exam Review, [Expectation-Maximization과 Gaussian Mixture Model](/concepts/expectation-maximization과-gaussian-mixture-model/), [내적 Norm 거리](/concepts/내적-norm-거리/)
+관련: [Expectation-Maximization과 Gaussian Mixture Model](/concepts/expectation-maximization과-gaussian-mixture-model/), [내적 Norm 거리](/concepts/내적-norm-거리/)
 
