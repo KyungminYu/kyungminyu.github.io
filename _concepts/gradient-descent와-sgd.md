@@ -33,7 +33,3 @@ Objective가 같은 해를 여러 개 허용해도 initialization과 update traj
 ## 연결
 
 [Convexity](/concepts/convexity/) · [Empirical Risk Minimization](/concepts/empirical-risk-minimization/) · [Regularization](/concepts/regularization/)
-
-## 근거
-
-Lecture 2–4 자료, Assignment 1 Problems 4–5.

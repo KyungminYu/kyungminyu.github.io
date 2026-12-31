@@ -26,7 +26,3 @@ $$\text{error}=\text{noise}+\text{bias}^2+\text{variance}.$$
 
 [Regularization](/concepts/regularization/) · [일반화와 모델 평가](/concepts/일반화와-모델-평가/)
 
-## 근거
-
-Lecture 3–4 자료.
-

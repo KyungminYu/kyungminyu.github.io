@@ -25,7 +25,3 @@ ERM은 학습 문제를 **model family + loss + optimization**으로 분해한�
 
 [선형 모델](/concepts/선형-모델/) · [Gradient Descent와 SGD](/concepts/gradient-descent와-sgd/) · [Regularization](/concepts/regularization/) · [일반화와 모델 평가](/concepts/일반화와-모델-평가/)
 
-## 근거
-
-Lecture 1–3 개인 노트 및 slides.
-

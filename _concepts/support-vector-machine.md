@@ -59,7 +59,3 @@ Feasible set은 box와 hyperplane의 교집합이다. Gradient ascent 뒤 이 �
 ## 연결
 
 [손실 함수와 마진](/concepts/손실-함수와-마진/) · [Kernel Method](/concepts/kernel-method/) · [Regularization](/concepts/regularization/) · [Constrained Optimization과 Projected Gradient Descent](/concepts/constrained-optimization과-projected-gradient-descent/)
-
-## 근거
-
-Lecture 5 개인 노트, lecture/discussion slides.

@@ -35,7 +35,3 @@ f(x)=\sum_i\alpha_i k(x_i,x).$$
 ## 연결
 
 [선형 모델](/concepts/선형-모델/) · [Regularization](/concepts/regularization/) · [Support Vector Machine](/concepts/support-vector-machine/)
-
-## 근거
-
-Lecture 4–5 개인 노트와 slides, Assignment 2 Problem 4.

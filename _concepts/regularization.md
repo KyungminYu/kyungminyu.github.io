@@ -36,7 +36,3 @@ $\lambda$는 training loss만 보고 정하지 않고 validation set으로 선�
 
 [Bias-Variance Tradeoff](/concepts/bias-variance-tradeoff/) · [Kernel Method](/concepts/kernel-method/) · [Support Vector Machine](/concepts/support-vector-machine/)
 
-## 근거
-
-Lecture 3–5 자료, Assignment 2 Problems 2–3.
-

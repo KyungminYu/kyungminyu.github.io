@@ -28,7 +28,3 @@ Convexity는 optimization landscape에 관한 성질이지 generalization 보장
 
 [Gradient Descent와 SGD](/concepts/gradient-descent와-sgd/) · [손실 함수와 마진](/concepts/손실-함수와-마진/)
 
-## 근거
-
-Lecture 2–5 자료.
-
