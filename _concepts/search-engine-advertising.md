@@ -14,4 +14,3 @@ Search engine advertising matches a query and user context to eligible ads, then
 Key ideas include keyword targeting, advertiser bids, click-through rate estimation, quality score, ad rank, and cost-per-click pricing. The optimization problem has multiple stakeholders: users want useful results, advertisers want conversions, and the platform wants sustainable revenue.
 
 This topic connects organic [Query Processing](/concepts/query-processing/) and ranking with incentives. Poorly aligned metrics can reward misleading ads or high bids with low relevance.
-

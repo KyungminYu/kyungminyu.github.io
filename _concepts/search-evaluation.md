@@ -13,5 +13,3 @@ Offline evaluation uses a test collection: documents, queries, and relevance jud
 
 Evaluation closes the loop on [Search Engine Architecture](/concepts/search-engine-architecture/) and compares alternative [Information Retrieval Models](/concepts/information-retrieval-models/).
 
-Back: Week 2 - Evaluation and Crawling
-

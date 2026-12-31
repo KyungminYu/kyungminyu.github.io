@@ -13,5 +13,3 @@ Video retrieval combines title, description, transcript, entities, visual/audio 
 
 Connections: [Text Processing](/concepts/text-processing/), [Query Processing](/concepts/query-processing/), [Search Evaluation](/concepts/search-evaluation/), [Information Retrieval Models](/concepts/information-retrieval-models/).
 
-Back: Week 5 - Index Construction and Video Search
-

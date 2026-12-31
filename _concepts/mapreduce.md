@@ -18,4 +18,3 @@ For distributed inverted-index construction:
 - Reduce merges them into the term's postings list.
 
 The model enables data-parallel processing and failure recovery, but shuffle traffic, skewed keys, and multi-stage algorithms can be expensive. A combiner can reduce network traffic when the operation is safe to aggregate locally.
-

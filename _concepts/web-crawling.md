@@ -17,5 +17,3 @@ A crawler repeatedly selects a URL from the frontier, checks policy and politene
 - Clean documents feed [Text Processing](/concepts/text-processing/) and [Inverted Index](/concepts/inverted-index/).
 - Crawl quality limits the ceiling of [Search Evaluation](/concepts/search-evaluation/).
 
-Back: Week 3 - Crawling and Deduplication
-

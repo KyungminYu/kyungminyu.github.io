@@ -13,5 +13,3 @@ An inverted index maps each term to a postings list. A posting can store documen
 
 [Text Processing](/concepts/text-processing/) determines the terms inserted. [Query Processing](/concepts/query-processing/) traverses postings. [TF-IDF and Cosine Similarity](/concepts/tf-idf-and-cosine-similarity/) uses document and collection statistics stored alongside them.
 
-Back: Week 4 - IR Basics and Inverted Indexes
-

@@ -20,5 +20,3 @@ Each stage changes the representation of information. [Web Crawling](/concepts/w
 - index size vs. query speed
 - precision vs. recall
 
-Back: CSCI 572 - Course Map
-
