@@ -20,7 +20,7 @@ from pathlib import Path
 
 DEFAULT_SOURCE = (
     Path.home()
-    / "Library/Mobile Documents/iCloud~md~obsidian/Documents/Note taking/20. Concept"
+    / "Library/Mobile Documents/iCloud~md~obsidian/Documents/Note taking/20. Notes"
 )
 DEFAULT_REPO = Path(__file__).resolve().parents[1]
 GENERATED_MARKER = "<!-- Generated concept. Do not edit this copy. -->"
@@ -116,7 +116,7 @@ def build_concept_paths(files: list[Path], source: Path) -> tuple[dict[Path, tup
         title = unicodedata.normalize("NFC", path.stem)
         slug = slugify(title)
         rel_dir = f"_concepts/{folder_slug_prefix}" if folder_slug_prefix else "_concepts"
-        url_dir = f"/concepts/{folder_slug_prefix}" if folder_slug_prefix else "/concepts"
+        url_dir = f"/notes/{folder_slug_prefix}" if folder_slug_prefix else "/notes"
 
         candidate = f"{rel_dir}/{slug}.md"
         if candidate in used_rel_paths:

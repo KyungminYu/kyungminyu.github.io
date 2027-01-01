@@ -18,7 +18,7 @@ permalink: /blog/:year/:month/:day/:title/
 collections:
   concepts:
     output: true
-    permalink: /concepts/:name/
+    permalink: /notes/:name/
 
 defaults:
   - scope:

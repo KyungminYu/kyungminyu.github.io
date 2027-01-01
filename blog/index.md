@@ -17,5 +17,5 @@ permalink: /blog/
   {% endfor %}
 </ul>
 {% else %}
-<p>No posts yet. In the meantime, feel free to explore the <a href="{{ '/concepts/' | relative_url }}">engineering concept notes</a> or <a href="{{ '/portfolio/' | relative_url }}">selected projects</a>.</p>
+<p>No posts yet. In the meantime, feel free to explore the <a href="{{ '/notes/' | relative_url }}">engineering notes</a> or <a href="{{ '/portfolio/' | relative_url }}">selected projects</a>.</p>
 {% endif %}

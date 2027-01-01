@@ -9,7 +9,7 @@ layout: default
         <p class="kicker">{{ page.kicker | escape }}</p>
       {% elsif page.collection == 'concepts' %}
         <p class="kicker">
-          Concept Note · <a href="{{ '/concepts/' | relative_url }}">All Concepts</a>{% if page.folder and page.folder != "" %} / {{ page.folder | escape }}{% endif %}
+          Note · <a href="{{ '/notes/' | relative_url }}">All Notes</a>{% if page.folder and page.folder != "" %} / {{ page.folder | replace: '/', ' / ' | escape }}{% endif %}
         </p>
       {% endif %}
       <h1 class="page-title">{{ page.title | escape }}</h1>

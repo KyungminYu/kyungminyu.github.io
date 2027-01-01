@@ -1,9 +1,11 @@
 ---
 layout: page
-title: Concepts
+title: Notes
 kicker: Engineering Reference
 subtitle: Concise notes on algorithms, systems, distributed computing, and machine learning.
-permalink: /concepts/
+permalink: /notes/
+redirect_from:
+  - /concepts/
 wide: true
 ---
 
@@ -15,8 +17,8 @@ wide: true
     type="search"
     id="concept-search"
     class="concept-search"
-    placeholder="Filter concepts..."
-    aria-label="Filter concepts"
+    placeholder="Filter notes..."
+    aria-label="Filter notes"
   />
 </div>
 
