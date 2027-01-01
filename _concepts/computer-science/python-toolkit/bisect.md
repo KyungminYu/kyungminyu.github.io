@@ -139,12 +139,3 @@ insort_right(nums, x)
 - **Right = x 이하인 원소 개수**
     
 - **Right - Left = x와 동일한 원소 개수**
-    
-
-## Related Notes
-
-- Binary Search
-    
-- Sorted Array
-    
-- Lower Bound and Upper Bound
