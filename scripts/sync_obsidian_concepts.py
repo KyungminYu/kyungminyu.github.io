@@ -50,13 +50,13 @@ def split_front_matter(text: str) -> tuple[list[str], str]:
     preserved = [
         line
         for line in lines
-        if not re.match(r"^(layout|title|permalink|source_note):\s*", line)
+        if not re.match(r"^(layout|title|permalink|source_note|folder):\s*", line)
     ]
     return preserved, body
 
 
 def convert_wikilinks(
-    text: str, slug_by_title: dict[str, str], warnings: list[str], source_name: str
+    text: str, url_by_target: dict[str, str], warnings: list[str], source_name: str
 ) -> str:
     # Attachments are private source material. Remove any line that references a
     # PDF instead of exposing its filename or leaving a broken public link.
@@ -73,16 +73,17 @@ def convert_wikilinks(
         raw = match.group(2).replace(r"\|", "|")
         target_and_anchor, sep, label = raw.partition("|")
         target, anchor_sep, anchor = target_and_anchor.partition("#")
-        target = target.strip()
+        target = unicodedata.normalize("NFC", target.strip())
         label = label.strip() if sep else (anchor.strip() if anchor_sep else target)
-        key = unicodedata.normalize("NFC", Path(target).stem)
 
         if embed:
             warnings.append(f"{source_name}: skipped Obsidian embed [[{raw}]]")
             return label
 
-        slug = slug_by_title.get(key)
-        if slug is None:
+        # Match full relative path first (e.g. "Algorithm/DP"), then fallback to stem.
+        target_no_ext = target[:-3] if target.lower().endswith(".md") else target
+        url_path = url_by_target.get(target_no_ext) or url_by_target.get(Path(target_no_ext).stem)
+        if url_path is None:
             warnings.append(f"{source_name}: private or missing link [[{raw}]] kept as text")
             return label
 
@@ -91,23 +92,58 @@ def convert_wikilinks(
             suffix = "#" + slugify(anchor)
         # Avoid Liquid filters here: their `|` character breaks Markdown table
         # parsing when a wikilink appears inside a table cell.
-        return f"[{label}](/concepts/{slug}/{suffix})"
+        return f"[{label}]({url_path}{suffix})"
 
     return WIKILINK_RE.sub(replace, text)
 
 
-def unique_slugs(files: list[Path]) -> dict[str, str]:
-    result: dict[str, str] = {}
-    used: set[str] = set()
+def build_concept_paths(files: list[Path], source: Path) -> tuple[dict[Path, tuple[str, str, str]], dict[str, str]]:
+    """Map each source file to (folder, relative_file_path, permalink) and wikilink targets."""
+    meta_by_file: dict[Path, tuple[str, str, str]] = {}
+    url_by_target: dict[str, str] = {}
+    used_rel_paths: set[str] = set()
+
     for path in files:
+        rel = path.relative_to(source)
+        folder_parts = [
+            unicodedata.normalize("NFC", part)
+            for part in rel.parent.parts
+            if part not in ("", ".")
+        ]
+        folder = "/".join(folder_parts)
+        folder_slug_prefix = "/".join(slugify(part) for part in folder_parts)
+
         title = unicodedata.normalize("NFC", path.stem)
         slug = slugify(title)
-        if slug in used:
-            digest = hashlib.sha1(title.encode("utf-8")).hexdigest()[:8]
+        rel_dir = f"_concepts/{folder_slug_prefix}" if folder_slug_prefix else "_concepts"
+        url_dir = f"/concepts/{folder_slug_prefix}" if folder_slug_prefix else "/concepts"
+
+        candidate = f"{rel_dir}/{slug}.md"
+        if candidate in used_rel_paths:
+            digest = hashlib.sha1(rel.as_posix().encode("utf-8")).hexdigest()[:8]
             slug = f"{slug}-{digest}"
-        used.add(slug)
-        result[title] = slug
-    return result
+            candidate = f"{rel_dir}/{slug}.md"
+
+        used_rel_paths.add(candidate)
+        permalink = f"{url_dir}/{slug}/"
+        meta_by_file[path] = (folder, candidate, permalink)
+
+        rel_no_ext = unicodedata.normalize("NFC", rel.with_suffix("").as_posix())
+        url_by_target[rel_no_ext] = permalink
+        url_by_target.setdefault(title, permalink)
+
+    return meta_by_file, url_by_target
+
+
+def prune_empty_dirs(root: Path) -> None:
+    if not root.is_dir():
+        return
+    for subdir in sorted(root.rglob("*"), key=lambda p: len(p.parts), reverse=True):
+        if subdir.is_dir():
+            try:
+                subdir.rmdir()
+            except OSError:
+                pass
 
 
 def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
@@ -115,7 +151,6 @@ def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
     repo = repo.expanduser().resolve()
     destination = repo / "_concepts"
     manifest_path = repo / ".concept-sync-manifest.json"
-    lock_path = repo / ".git" / "concept-sync.lock"
 
     if not source.is_dir():
         print(f"ERROR: source folder does not exist: {source}", file=sys.stderr)
@@ -142,28 +177,34 @@ def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
         )
         return 2
 
-    slug_by_title = unique_slugs(files)
+    meta_by_file, url_by_target = build_concept_paths(files, source)
     warnings: list[str] = []
     outputs: dict[str, str] = {}
 
     for path in files:
         title = unicodedata.normalize("NFC", path.stem)
-        slug = slug_by_title[title]
+        folder, relative, permalink = meta_by_file[path]
+        rel_source = unicodedata.normalize("NFC", path.relative_to(source).as_posix())
         raw = path.read_text(encoding="utf-8")
         preserved_front_matter, body = split_front_matter(raw)
-        body = convert_wikilinks(body, slug_by_title, warnings, path.name)
+        body = convert_wikilinks(body, url_by_target, warnings, rel_source)
         front_matter = [
             "---",
             f"title: {yaml_string(title)}",
-            f"permalink: /concepts/{slug}/",
-            f"source_note: {yaml_string(path.name)}",
-            *preserved_front_matter,
-            "---",
-            GENERATED_MARKER,
-            "",
-            "",
+            f"permalink: {permalink}",
+            f"source_note: {yaml_string(rel_source)}",
         ]
-        relative = f"_concepts/{slug}.md"
+        if folder:
+            front_matter.append(f"folder: {yaml_string(folder)}")
+        front_matter.extend(
+            [
+                *preserved_front_matter,
+                "---",
+                GENERATED_MARKER,
+                "",
+                "",
+            ]
+        )
         outputs[relative] = "\n".join(front_matter) + body.lstrip("\n")
 
     changed: list[str] = []
@@ -182,6 +223,7 @@ def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
             target = repo / relative
             if target.is_file() and GENERATED_MARKER in target.read_text(encoding="utf-8")[:500]:
                 target.unlink()
+        prune_empty_dirs(destination)
         manifest = {"files": sorted(outputs)}
         manifest_path.write_text(
             json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

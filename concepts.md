@@ -20,35 +20,88 @@ wide: true
   />
 </div>
 
-<ul class="concept-grid" id="concept-grid">
-  {% for concept in concepts %}
-    <li>
-      <a class="concept-card" href="{{ concept.url | relative_url }}">
-        <strong>{{ concept.title | escape }}</strong>
-        <span>→</span>
-      </a>
-    </li>
+{% assign folder_names = concepts | map: "folder" | compact | uniq | sort %}
+<div class="concept-groups" id="concept-groups">
+  {% for folder_name in folder_names %}
+    {% assign group_items = concepts | where: "folder", folder_name %}
+    {% if group_items.size > 0 %}
+      <section class="concept-group" data-folder="{{ folder_name | escape }}">
+        <div class="concept-group-header">
+          <h2 class="concept-group-title">{{ folder_name | escape }}</h2>
+          <span class="concept-group-count">{{ group_items.size }}</span>
+        </div>
+        <ul class="concept-grid">
+          {% for concept in group_items %}
+            <li>
+              <a class="concept-card" href="{{ concept.url | relative_url }}">
+                <strong>{{ concept.title | escape }}</strong>
+                <span>→</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
   {% endfor %}
-</ul>
+
+  {% assign root_items = concepts | where: "folder", nil %}
+  {% if root_items.size > 0 %}
+    <section class="concept-group" data-folder="General">
+      {% if folder_names.size > 0 %}
+        <div class="concept-group-header">
+          <h2 class="concept-group-title">General</h2>
+          <span class="concept-group-count">{{ root_items.size }}</span>
+        </div>
+      {% endif %}
+      <ul class="concept-grid">
+        {% for concept in root_items %}
+          <li>
+            <a class="concept-card" href="{{ concept.url | relative_url }}">
+              <strong>{{ concept.title | escape }}</strong>
+              <span>→</span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+</div>
 
 <script>
   (function () {
     const input = document.getElementById("concept-search");
-    const grid = document.getElementById("concept-grid");
+    const groupsContainer = document.getElementById("concept-groups");
     const count = document.getElementById("concepts-count");
-    if (!input || !grid) return;
+    if (!input || !groupsContainer) return;
 
-    const items = Array.from(grid.children);
+    const groups = Array.from(groupsContainer.querySelectorAll(".concept-group"));
+    const totalCount = groupsContainer.querySelectorAll(".concept-grid > li").length;
+
     input.addEventListener("input", function () {
       const q = input.value.trim().toLowerCase();
       let visible = 0;
-      items.forEach(function (li) {
-        const match = !q || li.textContent.toLowerCase().includes(q);
-        li.style.display = match ? "" : "none";
-        if (match) visible += 1;
+
+      groups.forEach(function (group) {
+        const folderMatch = (group.dataset.folder || "").toLowerCase().includes(q);
+        const items = Array.from(group.querySelectorAll(".concept-grid > li"));
+        let groupVisible = 0;
+
+        items.forEach(function (li) {
+          const match = !q || folderMatch || li.textContent.toLowerCase().includes(q);
+          li.style.display = match ? "" : "none";
+          if (match) {
+            groupVisible += 1;
+            visible += 1;
+          }
+        });
+
+        const groupCount = group.querySelector(".concept-group-count");
+        if (groupCount) groupCount.textContent = String(groupVisible);
+        group.style.display = groupVisible > 0 ? "" : "none";
       });
+
       if (count) {
-        count.textContent = q ? visible + " of " + items.length + " notes" : items.length + " notes";
+        count.textContent = q ? visible + " of " + totalCount + " notes" : totalCount + " notes";
       }
     });
   })();
