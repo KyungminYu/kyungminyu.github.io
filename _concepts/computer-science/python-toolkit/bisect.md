@@ -143,7 +143,7 @@ insort_right(nums, x)
 
 ## Related Notes
 
-- [Binary Search](/notes/computer-science/python-toolkit/binary-search/)
+- Binary Search
     
 - Sorted Array
     
