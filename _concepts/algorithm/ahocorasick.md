@@ -1,7 +1,8 @@
 ---
 title: "AhoCorasick"
-permalink: /concepts/ahocorasick/
-source_note: "AhoCorasick.md"
+permalink: /concepts/algorithm/ahocorasick/
+source_note: "Algorithm/AhoCorasick.md"
+folder: "Algorithm"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 

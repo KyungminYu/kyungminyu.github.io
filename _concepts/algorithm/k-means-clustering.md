@@ -1,7 +1,8 @@
 ---
 title: "K-means Clustering"
-permalink: /concepts/k-means-clustering/
-source_note: "K-means Clustering.md"
+permalink: /concepts/algorithm/k-means-clustering/
+source_note: "Algorithm/K-means Clustering.md"
+folder: "Algorithm"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
