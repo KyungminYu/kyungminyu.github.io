@@ -7,6 +7,7 @@ theme: minima
 
 plugins:
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 author:
   name: Kyungmin Yu
@@ -26,6 +27,10 @@ defaults:
       type: concepts
     values:
       layout: page
+  - scope:
+      path: "assets/resume"
+    values:
+      sitemap: false
 
 minima:
   skin: auto

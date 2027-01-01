@@ -1,0 +1,8 @@
+---
+layout: null
+---
+User-agent: *
+Disallow: /assets/resume/
+Disallow: /resume/
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

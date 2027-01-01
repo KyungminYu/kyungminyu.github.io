@@ -5,6 +5,8 @@ kicker: Curriculum Vitae
 subtitle: Software engineering, systems performance, and applied AI.
 permalink: /resume/
 wide: true
+noindex: true
+sitemap: false
 ---
 
 <p>You can view or download my current software engineering resume below.</p>
