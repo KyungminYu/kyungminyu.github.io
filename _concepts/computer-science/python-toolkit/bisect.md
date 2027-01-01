@@ -6,8 +6,6 @@ folder: "Computer Science/Python Toolkit"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
-# bisect
-
 ## 기본 사용법
 
 정렬된 배열에서 특정 값의 삽입 위치를 이진 탐색으로 찾는다.
