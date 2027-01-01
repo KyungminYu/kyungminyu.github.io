@@ -8,6 +8,7 @@ are marked and tracked in a manifest so unrelated files are never deleted.
 from __future__ import annotations
 
 import argparse
+from datetime import datetime
 import fcntl
 import hashlib
 import json
@@ -50,7 +51,7 @@ def split_front_matter(text: str) -> tuple[list[str], str]:
     preserved = [
         line
         for line in lines
-        if not re.match(r"^(layout|title|permalink|source_note|folder):\s*", line)
+        if not re.match(r"^(layout|title|permalink|source_note|folder|updated_at):\s*", line)
     ]
     return preserved, body
 
@@ -185,6 +186,7 @@ def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
         title = unicodedata.normalize("NFC", path.stem)
         folder, relative, permalink = meta_by_file[path]
         rel_source = unicodedata.normalize("NFC", path.relative_to(source).as_posix())
+        updated_at = datetime.fromtimestamp(path.stat().st_mtime).strftime("%Y-%m-%d")
         raw = path.read_text(encoding="utf-8")
         preserved_front_matter, body = split_front_matter(raw)
         body = convert_wikilinks(body, url_by_target, warnings, rel_source)
@@ -193,6 +195,7 @@ def sync(source: Path, repo: Path, check: bool, allow_empty: bool) -> int:
             f"title: {yaml_string(title)}",
             f"permalink: {permalink}",
             f"source_note: {yaml_string(rel_source)}",
+            f"updated_at: {yaml_string(updated_at)}",
         ]
         if folder:
             front_matter.append(f"folder: {yaml_string(folder)}")

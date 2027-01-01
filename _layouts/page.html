@@ -16,6 +16,12 @@ layout: default
       {% if page.subtitle %}
         <p class="page-subtitle">{{ page.subtitle | escape }}</p>
       {% endif %}
+      {% assign modified = page.last_modified_at | default: page.updated_at %}
+      {% if modified %}
+        <p class="page-meta">
+          Updated <time datetime="{{ modified | date_to_xmlschema }}">{{ modified | date: "%B %-d, %Y" }}</time>
+        </p>
+      {% endif %}
     </header>
 
     <div class="post-content">

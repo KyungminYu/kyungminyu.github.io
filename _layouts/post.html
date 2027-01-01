@@ -9,6 +9,10 @@ layout: default
         <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
           {{ page.date | date: "%B %-d, %Y" }}
         </time>
+        {% assign modified = page.last_modified_at | default: page.updated_at %}
+        {% if modified %}
+          · Updated <time datetime="{{ modified | date_to_xmlschema }}" itemprop="dateModified">{{ modified | date: "%B %-d, %Y" }}</time>
+        {% endif %}
         {% if page.author %} · {{ page.author | escape }}{% endif %}
       </p>
       <h1 class="page-title" itemprop="name headline">{{ page.title | escape }}</h1>
