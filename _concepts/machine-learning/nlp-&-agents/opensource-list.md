@@ -2,6 +2,7 @@
 title: "OpenSource List"
 permalink: /notes/machine-learning/nlp-&-agents/opensource-list/
 source_note: "Machine Learning/NLP & Agents/OpenSource List.md"
+updated_at: "2026-10-28"
 folder: "Machine Learning/NLP & Agents"
 ---
 <!-- Generated concept. Do not edit this copy. -->

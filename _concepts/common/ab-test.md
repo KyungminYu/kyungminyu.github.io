@@ -2,6 +2,7 @@
 title: "AB Test"
 permalink: /notes/common/ab-test/
 source_note: "Common/AB Test.md"
+updated_at: "2027-01-01"
 folder: "Common"
 ---
 <!-- Generated concept. Do not edit this copy. -->

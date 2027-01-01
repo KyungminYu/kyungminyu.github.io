@@ -2,6 +2,7 @@
 title: "Constrained Optimization과 Projected Gradient Descent"
 permalink: /notes/machine-learning/core-concepts/constrained-optimization과-projected-gradient-descent/
 source_note: "Machine Learning/Core Concepts/Constrained Optimization과 Projected Gradient Descent.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

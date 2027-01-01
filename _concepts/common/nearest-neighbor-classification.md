@@ -2,6 +2,7 @@
 title: "Nearest Neighbor Classification"
 permalink: /notes/common/nearest-neighbor-classification/
 source_note: "Common/Nearest Neighbor Classification.md"
+updated_at: "2027-01-01"
 folder: "Common"
 tags:
   - concept/classification

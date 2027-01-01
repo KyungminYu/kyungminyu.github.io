@@ -2,6 +2,7 @@
 title: "Bandit"
 permalink: /notes/machine-learning/reinforcement-learning/bandit/
 source_note: "Machine Learning/Reinforcement Learning/Bandit.md"
+updated_at: "2026-12-01"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

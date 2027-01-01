@@ -2,6 +2,7 @@
 title: "Softmax"
 permalink: /notes/machine-learning/core-concepts/softmax/
 source_note: "Machine Learning/Core Concepts/Softmax.md"
+updated_at: "2026-12-01"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

@@ -2,6 +2,7 @@
 title: "Least Squares와 Normal Equation"
 permalink: /notes/machine-learning/core-concepts/least-squares와-normal-equation/
 source_note: "Machine Learning/Core Concepts/Least Squares와 Normal Equation.md"
+updated_at: "2026-10-02"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

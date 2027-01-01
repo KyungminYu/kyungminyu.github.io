@@ -2,6 +2,7 @@
 title: "Inverted Index"
 permalink: /notes/information-retrieval/inverted-index/
 source_note: "Information Retrieval/Inverted Index.md"
+updated_at: "2026-12-30"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/indexing]
 aliases: [역색인]

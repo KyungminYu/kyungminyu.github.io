@@ -2,6 +2,7 @@
 title: "Quadratic Form과 PSD"
 permalink: /notes/machine-learning/math-&-linear-algebra/quadratic-form과-psd/
 source_note: "Machine Learning/Math & Linear Algebra/Quadratic Form과 PSD.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

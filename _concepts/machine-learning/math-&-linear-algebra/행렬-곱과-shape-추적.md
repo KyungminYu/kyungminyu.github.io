@@ -2,6 +2,7 @@
 title: "행렬 곱과 Shape 추적"
 permalink: /notes/machine-learning/math-&-linear-algebra/행렬-곱과-shape-추적/
 source_note: "Machine Learning/Math & Linear Algebra/행렬 곱과 Shape 추적.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

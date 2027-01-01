@@ -2,6 +2,7 @@
 title: "Gram Matrix와 Kernel Matrix"
 permalink: /notes/machine-learning/core-concepts/gram-matrix와-kernel-matrix/
 source_note: "Machine Learning/Core Concepts/Gram Matrix와 Kernel Matrix.md"
+updated_at: "2026-10-02"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

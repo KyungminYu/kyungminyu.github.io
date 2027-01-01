@@ -2,6 +2,7 @@
 title: "Policy Gradient"
 permalink: /notes/machine-learning/reinforcement-learning/policy-gradient/
 source_note: "Machine Learning/Reinforcement Learning/Policy Gradient.md"
+updated_at: "2026-12-02"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

@@ -2,6 +2,7 @@
 title: "REST vs RPC"
 permalink: /notes/system-design/apis-&-networking/rest-vs-rpc/
 source_note: "System Design/APIs & Networking/REST vs RPC.md"
+updated_at: "2026-11-23"
 folder: "System Design/APIs & Networking"
 ---
 <!-- Generated concept. Do not edit this copy. -->

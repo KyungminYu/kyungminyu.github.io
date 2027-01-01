@@ -2,6 +2,7 @@
 title: "Pseudo-label"
 permalink: /notes/machine-learning/core-concepts/pseudo-label/
 source_note: "Machine Learning/Core Concepts/Pseudo-label.md"
+updated_at: "2026-12-02"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

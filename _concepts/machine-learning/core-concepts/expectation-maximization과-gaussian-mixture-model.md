@@ -2,6 +2,7 @@
 title: "Expectation-Maximization과 Gaussian Mixture Model"
 permalink: /notes/machine-learning/core-concepts/expectation-maximization과-gaussian-mixture-model/
 source_note: "Machine Learning/Core Concepts/Expectation-Maximization과 Gaussian Mixture Model.md"
+updated_at: "2027-01-01"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

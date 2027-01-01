@@ -2,6 +2,7 @@
 title: "Rocchio Classification"
 permalink: /notes/information-retrieval/rocchio-classification/
 source_note: "Information Retrieval/Rocchio Classification.md"
+updated_at: "2026-12-03"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/classification]
 aliases: [centroid classifier, Rocchio]

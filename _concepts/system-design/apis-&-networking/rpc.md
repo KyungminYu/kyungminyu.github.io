@@ -2,6 +2,7 @@
 title: "RPC"
 permalink: /notes/system-design/apis-&-networking/rpc/
 source_note: "System Design/APIs & Networking/RPC.md"
+updated_at: "2026-11-23"
 folder: "System Design/APIs & Networking"
 ---
 <!-- Generated concept. Do not edit this copy. -->

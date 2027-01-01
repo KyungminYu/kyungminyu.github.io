@@ -2,6 +2,7 @@
 title: "Empirical Risk Minimization"
 permalink: /notes/machine-learning/core-concepts/empirical-risk-minimization/
 source_note: "Machine Learning/Core Concepts/Empirical Risk Minimization.md"
+updated_at: "2026-12-30"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

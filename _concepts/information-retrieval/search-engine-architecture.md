@@ -2,6 +2,7 @@
 title: "Search Engine Architecture"
 permalink: /notes/information-retrieval/search-engine-architecture/
 source_note: "Information Retrieval/Search Engine Architecture.md"
+updated_at: "2026-12-30"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/search-engine]
 aliases: [검색 엔진 구조]

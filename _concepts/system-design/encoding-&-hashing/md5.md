@@ -2,6 +2,7 @@
 title: "MD5"
 permalink: /notes/system-design/encoding-&-hashing/md5/
 source_note: "System Design/Encoding & Hashing/MD5.md"
+updated_at: "2026-11-16"
 folder: "System Design/Encoding & Hashing"
 ---
 <!-- Generated concept. Do not edit this copy. -->

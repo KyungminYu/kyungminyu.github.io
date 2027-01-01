@@ -2,6 +2,7 @@
 title: "Boolean and Advanced Search"
 permalink: /notes/information-retrieval/boolean-and-advanced-search/
 source_note: "Information Retrieval/Boolean and Advanced Search.md"
+updated_at: "2026-10-16"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/querying]
 aliases: [Boolean retrieval, Advanced search operators]

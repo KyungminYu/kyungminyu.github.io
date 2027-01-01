@@ -2,6 +2,7 @@
 title: "Eigenvalue와 SVD"
 permalink: /notes/machine-learning/math-&-linear-algebra/eigenvalue와-svd/
 source_note: "Machine Learning/Math & Linear Algebra/Eigenvalue와 SVD.md"
+updated_at: "2026-10-02"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

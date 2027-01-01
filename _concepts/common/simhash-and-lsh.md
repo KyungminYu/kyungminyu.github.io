@@ -2,6 +2,7 @@
 title: "SimHash and LSH"
 permalink: /notes/common/simhash-and-lsh/
 source_note: "Common/SimHash and LSH.md"
+updated_at: "2027-01-01"
 folder: "Common"
 tags:
   - concept/similarity

@@ -2,6 +2,7 @@
 title: "TF-IDF and Cosine Similarity"
 permalink: /notes/information-retrieval/tf-idf-and-cosine-similarity/
 source_note: "Information Retrieval/TF-IDF and Cosine Similarity.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/ranking]
 aliases: [TF-IDF, cosine similarity]

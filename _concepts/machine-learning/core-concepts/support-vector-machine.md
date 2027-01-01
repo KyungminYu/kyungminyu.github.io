@@ -2,6 +2,7 @@
 title: "Support Vector Machine"
 permalink: /notes/machine-learning/core-concepts/support-vector-machine/
 source_note: "Machine Learning/Core Concepts/Support Vector Machine.md"
+updated_at: "2026-12-30"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

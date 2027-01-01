@@ -2,6 +2,7 @@
 title: "Text Classification"
 permalink: /notes/information-retrieval/text-classification/
 source_note: "Information Retrieval/Text Classification.md"
+updated_at: "2026-10-16"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/classification]
 aliases: [document classification, 문서 분류]

@@ -2,6 +2,7 @@
 title: "Base64, Base62"
 permalink: /notes/system-design/encoding-&-hashing/base64,-base62/
 source_note: "System Design/Encoding & Hashing/Base64, Base62.md"
+updated_at: "2026-11-16"
 folder: "System Design/Encoding & Hashing"
 ---
 <!-- Generated concept. Do not edit this copy. -->

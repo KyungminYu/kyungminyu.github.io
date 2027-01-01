@@ -2,6 +2,7 @@
 title: "Ranked Retrieval Metrics"
 permalink: /notes/information-retrieval/ranked-retrieval-metrics/
 source_note: "Information Retrieval/Ranked Retrieval Metrics.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/evaluation]
 aliases: [AP, MAP, DCG, NDCG]

@@ -2,6 +2,7 @@
 title: "Reinforcement Learning with Verifiable Rewards"
 permalink: /notes/machine-learning/reinforcement-learning/reinforcement-learning-with-verifiable-rewards/
 source_note: "Machine Learning/Reinforcement Learning/Reinforcement Learning with Verifiable Rewards.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

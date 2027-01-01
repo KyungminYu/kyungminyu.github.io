@@ -2,6 +2,7 @@
 title: "Local Cache"
 permalink: /notes/system-design/caching/local-cache/
 source_note: "System Design/Caching/Local Cache.md"
+updated_at: "2026-11-24"
 folder: "System Design/Caching"
 ---
 <!-- Generated concept. Do not edit this copy. -->

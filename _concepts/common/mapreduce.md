@@ -2,6 +2,7 @@
 title: "MapReduce"
 permalink: /notes/common/mapreduce/
 source_note: "Common/MapReduce.md"
+updated_at: "2027-01-01"
 folder: "Common"
 tags:
   - concept/distributed-processing

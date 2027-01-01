@@ -2,6 +2,7 @@
 title: "Standing Query"
 permalink: /notes/information-retrieval/standing-query/
 source_note: "Information Retrieval/Standing Query.md"
+updated_at: "2026-10-16"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/classification]
 aliases: [persistent query, 상시 질의]

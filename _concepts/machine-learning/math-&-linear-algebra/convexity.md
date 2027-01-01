@@ -2,6 +2,7 @@
 title: "Convexity"
 permalink: /notes/machine-learning/math-&-linear-algebra/convexity/
 source_note: "Machine Learning/Math & Linear Algebra/Convexity.md"
+updated_at: "2026-12-30"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

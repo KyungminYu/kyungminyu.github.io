@@ -2,6 +2,7 @@
 title: "부분공간 Span 직교 Projection"
 permalink: /notes/machine-learning/math-&-linear-algebra/부분공간-span-직교-projection/
 source_note: "Machine Learning/Math & Linear Algebra/부분공간 Span 직교 Projection.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

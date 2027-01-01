@@ -2,6 +2,7 @@
 title: "Database Buffer Cache"
 permalink: /notes/system-design/caching/database-buffer-cache/
 source_note: "System Design/Caching/Database Buffer Cache.md"
+updated_at: "2026-11-24"
 folder: "System Design/Caching"
 ---
 <!-- Generated concept. Do not edit this copy. -->

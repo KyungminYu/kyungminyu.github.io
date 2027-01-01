@@ -2,6 +2,7 @@
 title: "내적 Norm 거리"
 permalink: /notes/machine-learning/math-&-linear-algebra/내적-norm-거리/
 source_note: "Machine Learning/Math & Linear Algebra/내적 Norm 거리.md"
+updated_at: "2026-10-02"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

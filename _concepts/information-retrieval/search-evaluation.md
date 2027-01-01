@@ -2,6 +2,7 @@
 title: "Search Evaluation"
 permalink: /notes/information-retrieval/search-evaluation/
 source_note: "Information Retrieval/Search Evaluation.md"
+updated_at: "2026-12-30"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/evaluation]
 aliases: [검색 평가]

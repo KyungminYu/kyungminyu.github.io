@@ -2,6 +2,7 @@
 title: "Policy"
 permalink: /notes/machine-learning/reinforcement-learning/policy/
 source_note: "Machine Learning/Reinforcement Learning/Policy.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

@@ -2,6 +2,7 @@
 title: "Information Retrieval Models"
 permalink: /notes/information-retrieval/information-retrieval-models/
 source_note: "Information Retrieval/Information Retrieval Models.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/retrieval]
 aliases: [IR models, 검색 모델]

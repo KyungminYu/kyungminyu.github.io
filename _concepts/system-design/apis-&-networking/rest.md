@@ -2,6 +2,7 @@
 title: "REST"
 permalink: /notes/system-design/apis-&-networking/rest/
 source_note: "System Design/APIs & Networking/REST.md"
+updated_at: "2026-11-24"
 folder: "System Design/APIs & Networking"
 ---
 <!-- Generated concept. Do not edit this copy. -->

@@ -2,6 +2,7 @@
 title: "Multi-Armed bandit - K-armed bandit"
 permalink: /notes/machine-learning/reinforcement-learning/multi-armed-bandit-k-armed-bandit/
 source_note: "Machine Learning/Reinforcement Learning/Multi-Armed bandit - K-armed bandit.md"
+updated_at: "2026-11-28"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

@@ -2,6 +2,7 @@
 title: "Text Processing"
 permalink: /notes/information-retrieval/text-processing/
 source_note: "Information Retrieval/Text Processing.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/text-processing]
 aliases: [텍스트 처리]

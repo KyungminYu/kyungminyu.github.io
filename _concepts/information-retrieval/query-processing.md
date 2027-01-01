@@ -2,6 +2,7 @@
 title: "Query Processing"
 permalink: /notes/information-retrieval/query-processing/
 source_note: "Information Retrieval/Query Processing.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/querying]
 aliases: [질의 처리]

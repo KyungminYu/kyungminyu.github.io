@@ -2,6 +2,7 @@
 title: "Group Relative Policy Optimization"
 permalink: /notes/machine-learning/reinforcement-learning/group-relative-policy-optimization/
 source_note: "Machine Learning/Reinforcement Learning/Group Relative Policy Optimization.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

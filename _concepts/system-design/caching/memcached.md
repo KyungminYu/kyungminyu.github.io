@@ -2,6 +2,7 @@
 title: "Memcached"
 permalink: /notes/system-design/caching/memcached/
 source_note: "System Design/Caching/Memcached.md"
+updated_at: "2026-11-24"
 folder: "System Design/Caching"
 ---
 <!-- Generated concept. Do not edit this copy. -->

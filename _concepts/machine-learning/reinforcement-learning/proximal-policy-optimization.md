@@ -2,6 +2,7 @@
 title: "Proximal Policy Optimization"
 permalink: /notes/machine-learning/reinforcement-learning/proximal-policy-optimization/
 source_note: "Machine Learning/Reinforcement Learning/Proximal Policy Optimization.md"
+updated_at: "2027-01-01"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

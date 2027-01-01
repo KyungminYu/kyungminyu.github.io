@@ -2,6 +2,7 @@
 title: "Web Crawling"
 permalink: /notes/information-retrieval/web-crawling/
 source_note: "Information Retrieval/Web Crawling.md"
+updated_at: "2026-12-30"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/crawling]
 aliases: [웹 크롤링]

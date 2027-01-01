@@ -2,6 +2,7 @@
 title: "Regret"
 permalink: /notes/machine-learning/reinforcement-learning/regret/
 source_note: "Machine Learning/Reinforcement Learning/Regret.md"
+updated_at: "2026-12-02"
 folder: "Machine Learning/Reinforcement Learning"
 ---
 <!-- Generated concept. Do not edit this copy. -->

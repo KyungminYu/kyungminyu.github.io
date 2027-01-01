@@ -2,6 +2,7 @@
 title: "Relevance Feedback"
 permalink: /notes/information-retrieval/relevance-feedback/
 source_note: "Information Retrieval/Relevance Feedback.md"
+updated_at: "2026-10-16"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/feedback]
 aliases: [관련성 피드백]

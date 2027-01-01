@@ -2,6 +2,7 @@
 title: "CDN"
 permalink: /notes/system-design/caching/cdn/
 source_note: "System Design/Caching/CDN.md"
+updated_at: "2026-11-24"
 folder: "System Design/Caching"
 ---
 <!-- Generated concept. Do not edit this copy. -->

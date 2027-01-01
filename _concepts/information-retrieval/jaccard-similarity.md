@@ -2,6 +2,7 @@
 title: "Jaccard Similarity"
 permalink: /notes/information-retrieval/jaccard-similarity/
 source_note: "Information Retrieval/Jaccard Similarity.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/similarity]
 ---

@@ -2,6 +2,7 @@
 title: "AhoCorasick"
 permalink: /notes/computer-science/algorithms/ahocorasick/
 source_note: "Computer Science/Algorithms/AhoCorasick.md"
+updated_at: "2026-12-23"
 folder: "Computer Science/Algorithms"
 ---
 <!-- Generated concept. Do not edit this copy. -->

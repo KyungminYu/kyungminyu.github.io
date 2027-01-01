@@ -2,6 +2,7 @@
 title: "Principal Component Analysis"
 permalink: /notes/machine-learning/core-concepts/principal-component-analysis/
 source_note: "Machine Learning/Core Concepts/Principal Component Analysis.md"
+updated_at: "2026-12-30"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

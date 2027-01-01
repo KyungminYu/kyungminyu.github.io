@@ -2,6 +2,7 @@
 title: "Search Engine Advertising"
 permalink: /notes/information-retrieval/search-engine-advertising/
 source_note: "Information Retrieval/Search Engine Advertising.md"
+updated_at: "2026-12-30"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/advertising]
 aliases: [SEA, sponsored search]

@@ -2,6 +2,7 @@
 title: "Video Search and Recommendation"
 permalink: /notes/information-retrieval/video-search-and-recommendation/
 source_note: "Information Retrieval/Video Search and Recommendation.md"
+updated_at: "2026-12-30"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/video-search]
 aliases: [YouTube search, video retrieval]

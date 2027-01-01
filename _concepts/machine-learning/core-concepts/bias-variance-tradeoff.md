@@ -2,6 +2,7 @@
 title: "Bias-Variance Tradeoff"
 permalink: /notes/machine-learning/core-concepts/bias-variance-tradeoff/
 source_note: "Machine Learning/Core Concepts/Bias-Variance Tradeoff.md"
+updated_at: "2026-12-30"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->

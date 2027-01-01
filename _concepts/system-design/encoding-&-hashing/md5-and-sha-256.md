@@ -2,6 +2,7 @@
 title: "MD5 and SHA 256"
 permalink: /notes/system-design/encoding-&-hashing/md5-and-sha-256/
 source_note: "System Design/Encoding & Hashing/MD5 and SHA 256.md"
+updated_at: "2026-11-16"
 folder: "System Design/Encoding & Hashing"
 ---
 <!-- Generated concept. Do not edit this copy. -->

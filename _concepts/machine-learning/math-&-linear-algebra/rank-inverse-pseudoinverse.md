@@ -2,6 +2,7 @@
 title: "Rank Inverse Pseudoinverse"
 permalink: /notes/machine-learning/math-&-linear-algebra/rank-inverse-pseudoinverse/
 source_note: "Machine Learning/Math & Linear Algebra/Rank Inverse Pseudoinverse.md"
+updated_at: "2026-12-03"
 folder: "Machine Learning/Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->

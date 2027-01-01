@@ -2,6 +2,7 @@
 title: "Duplicate Detection"
 permalink: /notes/information-retrieval/duplicate-detection/
 source_note: "Information Retrieval/Duplicate Detection.md"
+updated_at: "2026-10-02"
 folder: "Information Retrieval"
 tags: [course/csci572, concept/deduplication]
 aliases: [중복 제거, near duplicate detection]

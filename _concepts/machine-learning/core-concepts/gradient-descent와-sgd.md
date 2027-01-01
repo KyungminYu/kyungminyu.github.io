@@ -2,6 +2,7 @@
 title: "Gradient Descent와 SGD"
 permalink: /notes/machine-learning/core-concepts/gradient-descent와-sgd/
 source_note: "Machine Learning/Core Concepts/Gradient Descent와 SGD.md"
+updated_at: "2026-12-30"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->
