@@ -132,7 +132,7 @@ insort_right(nums, x)
 - `insort`는 탐색이 O(log n)이지만 원소 이동 때문에 전체 O(n)이다.
     
 
-## 핵심 암기
+## CHECK
 
 - **Left = x 미만인 원소 개수**
     
