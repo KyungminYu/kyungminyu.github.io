@@ -6,3 +6,6 @@ folder: "Computer Science/Python Toolkit"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
+bisect_left
+
+bisect_right
