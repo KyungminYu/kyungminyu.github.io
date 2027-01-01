@@ -44,23 +44,30 @@ wide: true
     {% endif %}
   {% endfor %}
 
-  {% assign root_items = concepts | where: "folder", nil %}
-  {% if root_items.size > 0 %}
+  {% assign root_count = 0 %}
+  {% for concept in concepts %}
+    {% unless concept.folder and concept.folder != "" %}
+      {% assign root_count = root_count | plus: 1 %}
+    {% endunless %}
+  {% endfor %}
+  {% if root_count > 0 %}
     <section class="concept-group" data-folder="General">
       {% if folder_names.size > 0 %}
         <div class="concept-group-header">
           <h2 class="concept-group-title">General</h2>
-          <span class="concept-group-count">{{ root_items.size }}</span>
+          <span class="concept-group-count">{{ root_count }}</span>
         </div>
       {% endif %}
       <ul class="concept-grid">
-        {% for concept in root_items %}
-          <li>
-            <a class="concept-card" href="{{ concept.url | relative_url }}">
-              <strong>{{ concept.title | escape }}</strong>
-              <span>→</span>
-            </a>
-          </li>
+        {% for concept in concepts %}
+          {% unless concept.folder and concept.folder != "" %}
+            <li>
+              <a class="concept-card" href="{{ concept.url | relative_url }}">
+                <strong>{{ concept.title | escape }}</strong>
+                <span>→</span>
+              </a>
+            </li>
+          {% endunless %}
         {% endfor %}
       </ul>
     </section>
