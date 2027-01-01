@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Blog
+kicker: Technical Writing
+subtitle: Essays and notes on software engineering, distributed systems, and applied AI.
 permalink: /blog/
 ---
 
@@ -15,6 +17,5 @@ permalink: /blog/
   {% endfor %}
 </ul>
 {% else %}
-No posts yet.
+<p>No posts yet. In the meantime, feel free to explore the <a href="{{ '/concepts/' | relative_url }}">engineering concept notes</a> or <a href="{{ '/portfolio/' | relative_url }}">selected projects</a>.</p>
 {% endif %}
-

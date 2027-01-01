@@ -1,0 +1,23 @@
+---
+layout: default
+---
+
+<div class="wrapper{% unless page.wide %} wrapper-narrow{% endunless %}">
+  <article class="page-article">
+    <header class="page-header">
+      {% if page.kicker %}
+        <p class="kicker">{{ page.kicker | escape }}</p>
+      {% elsif page.collection == 'concepts' %}
+        <p class="kicker">Concept Note · <a href="{{ '/concepts/' | relative_url }}">All Concepts</a></p>
+      {% endif %}
+      <h1 class="page-title">{{ page.title | escape }}</h1>
+      {% if page.subtitle %}
+        <p class="page-subtitle">{{ page.subtitle | escape }}</p>
+      {% endif %}
+    </header>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+  </article>
+</div>

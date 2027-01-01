@@ -1,30 +1,33 @@
 ---
 layout: page
 title: Resume
+kicker: Curriculum Vitae
+subtitle: Software engineering, systems performance, and applied AI.
 permalink: /resume/
+wide: true
 ---
 
-You can view or download my current software engineering resume below.
+<p>You can view or download my current software engineering resume below.</p>
 
-<p>
-  <a href="/assets/resume/Kyungmin-Yu-Resume.pdf" target="_blank" rel="noopener">
-    Open resume in a new tab
+<div class="resume-actions">
+  <a class="pill-btn pill-btn-primary" href="/assets/resume/Kyungmin-Yu-Resume.pdf" target="_blank" rel="noopener">
+    Open in new tab ↗
   </a>
-  &nbsp;·&nbsp;
-  <a href="/assets/resume/Kyungmin-Yu-Resume.pdf" download>
-    Download PDF
+  <a class="pill-btn" href="/assets/resume/Kyungmin-Yu-Resume.pdf" download>
+    Download PDF ↓
   </a>
-</p>
+</div>
 
-<object
-  data="/assets/resume/Kyungmin-Yu-Resume.pdf"
-  type="application/pdf"
-  width="100%"
-  height="900"
-  aria-label="Kyungmin Yu's resume">
-  <p>
-    PDF preview is not supported in this browser.
-    <a href="/assets/resume/Kyungmin-Yu-Resume.pdf">Open the resume</a> instead.
-  </p>
-</object>
-
+<div class="resume-frame">
+  <object
+    data="/assets/resume/Kyungmin-Yu-Resume.pdf"
+    type="application/pdf"
+    width="100%"
+    height="900"
+    aria-label="Kyungmin Yu's resume">
+    <p style="padding: 24px;">
+      PDF preview is not supported in this browser.
+      <a href="/assets/resume/Kyungmin-Yu-Resume.pdf">Open the resume</a> instead.
+    </p>
+  </object>
+</div>

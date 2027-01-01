@@ -1,0 +1,21 @@
+---
+layout: default
+---
+
+<div class="wrapper wrapper-narrow">
+  <article class="post-article" itemscope itemtype="http://schema.org/BlogPosting">
+    <header class="page-header">
+      <p class="kicker">
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {{ page.date | date: "%B %-d, %Y" }}
+        </time>
+        {% if page.author %} · {{ page.author | escape }}{% endif %}
+      </p>
+      <h1 class="page-title" itemprop="name headline">{{ page.title | escape }}</h1>
+    </header>
+
+    <div class="post-content" itemprop="articleBody">
+      {{ content }}
+    </div>
+  </article>
+</div>

@@ -1,6 +1,8 @@
 ---
 layout: page
 title: About
+kicker: Profile
+subtitle: Software Engineer · Los Angeles / Seoul
 permalink: /about/
 ---
 
@@ -11,4 +13,3 @@ My work on Samsung Notes spans Android product development, application performa
 My toolkit includes C++, Java, Kotlin, and Python, alongside PyTorch, TensorFlow, and ONNX Runtime. I’m interested in the engineering work that turns AI capabilities into reliable, useful product features.
 
 I enjoy taking an idea from user flows and system behavior through implementation, testing, and integration. I’m interested in opportunities across software engineering, applied AI/ML, and systems development.
-
