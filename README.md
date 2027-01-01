@@ -3,7 +3,7 @@
 This repository powers `https://kyungminyu.github.io/`.
 
 - `/blog/` contains technical writing generated from Markdown posts in `_posts/`.
-- `/Portfolio/` preserves the existing public portfolio URL and design.
+- `/portfolio/` preserves the existing public portfolio URL and design (with `/Portfolio/` redirecting here).
 - `/about/` and `/resume/` provide supporting profile pages.
 
 ## Local preview
