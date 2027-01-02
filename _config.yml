@@ -11,7 +11,6 @@ plugins:
 
 author:
   name: Kyungmin Yu
-  email: ykmyou@gmail.com
 
 show_excerpts: true
 permalink: /blog/:year/:month/:day/:title/
