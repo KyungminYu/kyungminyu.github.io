@@ -1,11 +1,145 @@
 ---
-title: "CH01-08. MoCo implementation code"
-permalink: /notes/machine-learning/ssl/03.-moco/ch01-08.-moco-implementation-code/
-source_note: "Machine Learning/SSL/03. MoCo/CH01-08. MoCo implementation code.md"
+title: "MoCo"
+permalink: /notes/machine-learning/ssl/moco/
+source_note: "Machine Learning/SSL/MoCo.md"
 updated_at: "2027-01-01"
-folder: "Machine Learning/SSL/03. MoCo"
+folder: "Machine Learning/SSL"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
+# MoCo (Momentum Contrast)
+
+## MoCo 개요
+
+MoCo(Momentum Contrast)는 Contrastive Learning 기반의 SSL 방법론이다.
+
+- **No Decoder**: Auto Encoder 계열처럼 디코더를 두지 않는다.
+- **No Proxy Task**: Rotation/Jigsaw 같은 휴리스틱 태스크를 쓰지 않는다.
+- 대신 **Contrastive Loss** 를 이용해 positive / negative 샘플의 관계만으로 학습한다.
+
+### SimCLR의 한계
+
+> **Negative Sample을 어떻게 다루느냐** 가 Contrastive Learning의 핵심 문제이다.
+
+- SimCLR은 InfoNCE를 이용하여 loss를 계산하며, **미니배치** 로 negative sample을 다룬다.
+- 성능을 높이려면 배치를 키워야 하지만, 이미지를 배치 상태로 다루면 **막대한 GPU 메모리** 가 필요하다.
+- 일반적인 GPU 환경에서는 학습이 사실상 불가능하다.
+
+### MoCo의 해결책
+
+> **Momentum Contrast for Unsupervised Visual Representation Learning**
+
+- **Queue** 를 이용하여 임베딩 형태로 negative sample을 저장 → 메모리 효율적으로 대규모 dictionary 구성
+- **Momentum Encoder** 를 이용하여 학습에 regularization을 가함 → dictionary의 일관성 유지
+
+---
+
+## Method
+
+### 1) Contrastive Learning (InfoNCE Loss)
+
+- SimCLR과 동일한 InfoNCE Loss 구조를 사용한다.
+- 차이점: Negative sample을 미니배치가 아닌 **큐(Queue)에서 가져온다**.
+- 큐에는 이전 step에서 미리 계산된 임베딩이 저장되어 있다.
+
+### 2) Dictionary (Momentum Encoder & Update)
+
+MoCo는 학습을 **사전(dictionary) 조회** 문제로 바라본다.
+
+#### A. Large Dictionary
+
+> 큰 사전은 **노이즈를 감소** 시킨다.
+
+- 이미지 원본 대신 **임베딩 벡터** 로 저장하므로, 적은 메모리로 대량의 데이터를 다룰 수 있다.
+- 배치 크기와 무관하게 dictionary 크기를 키울 수 있다 (기본값 K=65536).
+
+#### B. Consistent Dictionary
+
+> Query와 Queue를 비교할 때 **일관성(consistency)** 을 유지해야 한다.
+
+- 인코더가 매 step마다 크게 바뀌면, 큐에 저장된 과거 임베딩과 현재 임베딩 사이에 불일치가 생긴다.
+- 이를 해결하기 위해 **Momentum Encoder** 를 사용한다.
+
+- Key Encoder의 파라미터는 Query Encoder의 파라미터를 **지수이동평균(EMA)** 으로 천천히 따라간다.
+- $\theta_k \leftarrow m \cdot \theta_k + (1 - m) \cdot \theta_q$ , 보통 $m = 0.999$
+
+### 3) Shuffling Batch Norm
+
+> Batch Normalization을 통한 **정보 누출** 로 모델 성능이 하락하는 문제를 해결한다.
+
+- 일반적으로 각 GPU에 배치를 할당하면, 배치 자체의 distribution 차이로 인해 임베딩 결과에 차이가 발생한다.
+- 모델이 이 통계적 차이를 shortcut으로 이용하여 학습 성능이 저하될 수 있다.
+- **해결**: Key Encoder(Momentum Encoder)에 입력할 데이터를 **전체 GPU에 걸쳐 셔플** 한다.
+- Shuffled batch는 전체 데이터를 통틀어서 가져오므로, BN 통계에 노이즈를 주어 shortcut 학습을 방지한다.
+
+### InfoNCE 수식 및 구조 비교 (이미지 요약)
+- **InfoNCE Loss**:
+  $$\mathcal{L}_q = -\log \frac{\exp(q \cdot k_+ / \tau)}{\sum_{i=0}^{K} \exp(q \cdot k_i / \tau)}$$
+- **End-to-end vs Memory Bank vs MoCo**:
+  - `(a) End-to-end (SimCLR)`: $x^q, x^k$ 모두 각각 encoder $q$, encoder $k$를 거쳐 양방향 gradient가 흐른다.
+  - `(b) Memory Bank`: $x^q$만 encoder와 gradient를 거치고, $k$는 memory bank에서 sampling한다(gradient 없음, 일관성 저하).
+  - `(c) MoCo`: $x^q$는 encoder(gradient 흐름), $x^k$는 **momentum encoder**(gradient 없음, $\theta_k \leftarrow m\theta_k + (1-m)\theta_q$)를 거쳐 `queue`에 concat한다.
+
+---
+
+## Conceptual Comparison
+
+세 가지 Contrastive Learning 접근법의 구조적 차이를 비교한다.
+
+### End-to-End (SimCLR 방식)
+
+- 두 개의 인코더를 사용하며, **양방향 [역전파](/notes/machine-learning/core-concepts/backpropagation/)** 가 가능하다.
+- Dictionary 크기 = 배치 크기 → **GPU 메모리 사용량이 크다**.
+- 결과: 성능은 좋지만 비용이 매우 높다.
+
+### Memory Bank
+
+- Memory Bank에 모든 샘플의 키를 저장하여 dictionary를 구성한다.
+- Dictionary 크기에 대한 비용이 적게 든다.
+- **단방향 [역전파](/notes/machine-learning/core-concepts/backpropagation/)** — Memory Bank의 키는 gradient가 흐르지 않는다.
+- **문제**: 인코더가 계속 업데이트되므로, 과거에 저장된 키와 현재 키 사이에 **일관성(consistency)이 떨어진다**.
+- 결과: 연산은 줄지만 성능이 감소한다.
+
+### MoCo
+
+- Memory Bank와 동일한 구조이나, 키를 **Momentum Encoder** 에서 추출한다.
+- Momentum Encoder는 천천히 업데이트되므로, **일관성 있는(consistent) dictionary** 를 얻을 수 있다.
+- 동일하게 **단방향 [역전파](/notes/machine-learning/core-concepts/backpropagation/)** 를 사용한다.
+- 결과: **가장 좋은 성능**
+
+> MoCo는 큰 dictionary를 저비용으로 유지하면서, Momentum Encoder를 통해 일관성 있는 키를 제공함으로써 성능을 높였다.
+
+---
+
+## Experiments
+
+### [Ablation](/notes/machine-learning/core-concepts/ablation/): Momentum
+
+- Query Encoder와 Key Encoder가 같은 가중치를 공유할 때 ($m = 0$) 성능이 가장 낮다.
+- Momentum $m$ 이 클수록 (weight가 천천히 변할수록) 성능이 상승한다.
+- $m = 0.999$ 에서 최적 성능을 달성한다.
+
+### Linear Evaluation
+
+- MoCo로 사전학습한 backbone에 linear classifier를 붙여 평가한다.
+- Supervised learning과 비교 가능한 성능을 보인다.
+
+### Localization Experiments
+
+- Object detection, segmentation 등 downstream task에서도 MoCo 사전학습이 효과적이다.
+
+---
+
+## Conclusion
+
+- **Dictionary 기반 Contrastive Learning** 프레임워크를 제안하였다.
+- **Large Dictionary**: 임베딩을 Queue(Memory Bank)에 저장하여, 배치 크기와 무관하게 대규모 negative sample을 활용한다.
+- **Consistent Dictionary**: Momentum Encoder를 이용하여, 큐에 저장된 키의 일관성을 보장한다.
+- 좋은 성능과 효율적인 비용 관리를 동시에 달성하였다.
+
+---
+
+# 구현 코드 설명 (`code/train_moco.py`)
 
 ## Method Code 설명
 
@@ -217,3 +351,10 @@ class MoCo(nn.Module):
         loss = F.cross_entropy(logits, labels, reduction='mean')
         return loss
 ```
+
+---
+
+## 관련 개념
+- [SSL Overview](/notes/machine-learning/ssl/ssl-overview/)
+- [SimCLR](/notes/machine-learning/ssl/simclr/)
+- [BYOL](/notes/machine-learning/ssl/byol/)

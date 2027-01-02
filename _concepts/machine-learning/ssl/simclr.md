@@ -1,11 +1,143 @@
 ---
-title: "CH01-05. 디코더 없이 스스로 학습해보자(SimCLR)-code"
-permalink: /notes/machine-learning/ssl/02.-simclr/ch01-05.-디코더-없이-스스로-학습해보자(simclr)-code/
-source_note: "Machine Learning/SSL/02. SimCLR/CH01-05. 디코더 없이 스스로 학습해보자(SimCLR)-code.md"
+title: "SimCLR"
+permalink: /notes/machine-learning/ssl/simclr/
+source_note: "Machine Learning/SSL/SimCLR.md"
 updated_at: "2027-01-01"
-folder: "Machine Learning/SSL/02. SimCLR"
+folder: "Machine Learning/SSL"
 ---
 <!-- Generated concept. Do not edit this copy. -->
+
+# SimCLR (Simple Framework for Contrastive Learning of Visual Representations)
+
+## SimCLR 개요
+
+SimCLR은 대표적인 Contrastive Learning 기반 SSL 방법론이다.
+
+- **No Decoder**: Auto Encoder 계열처럼 디코더를 두지 않는다.
+- **No Proxy Task**: Rotation/Jigsaw 같은 휴리스틱 태스크를 쓰지 않는다.
+- 대신 **Contrastive Loss** 를 이용해 positive / negative 샘플의 관계만으로 학습한다.
+
+### 핵심 전제
+
+> **Augmentation은 이미지의 semantic 정보를 바꾸지 않는다.**
+
+즉, 같은 이미지에서 파생된 두 개의 augmented view는 "의미적으로 동일한" 샘플로 간주할 수 있다.
+
+### 학습 원리
+
+- 같은 이미지에서 나온 두 augmented view → **Positive pair**
+- 다른 이미지에서 나온 모든 view → **Negative pair**
+- 학습 목표:
+	- Positive 샘플의 임베딩은 **가깝게** 당긴다.
+	- Negative 샘플의 임베딩은 **멀게** 민다.
+
+---
+
+## Contribution (논문의 기여 4가지)
+
+1. Data Augmentation의 **조합(composition)** 에 따른 성능 차이를 체계적으로 실험하였다.
+2. **Projection Head** 라는 개념을 도입하였다.
+3. **InfoNCE Loss** 를 사용한 Contrastive Learning을 SSL에 적용하였다.
+4. **큰 배치 사이즈** 와 **긴 학습 epoch** 을 통해 성능을 크게 향상시킬 수 있음을 보였다.
+
+---
+
+## InfoNCE Loss
+
+### 기본 개념
+
+> 전체 비교군(positive + negative) 중에서 **positive sample을 positive로 맞출 확률** 을 최대화한다.
+
+### 동작 방식
+
+1. 하나의 입력 이미지를 서로 다른 augmentation으로 두 번 변환하여 두 개의 임베딩 벡터로 만든다.
+2. 배치 크기만큼 쌓였을 때, **같은 원본에서 나온 쌍은 positive**, **다른 원본에서 나온 것은 negative** 로 분류한다.
+3. Positive 값은 **높이고**, Negative 값은 **낮추는** 방향으로 학습한다.
+
+직관적으로는 softmax classifier와 동일한 형태를 가지며, temperature $\tau$ 로 분포의 날카로움을 조절한다.
+
+---
+
+## Random Augmentation
+
+### 실험 결과
+
+- **단일 transformation** 만 사용하는 경우에는 성능 향상이 미미하다.
+- **여러 augmentation의 조합** 을 사용할 때 큰 성능 향상이 나타난다.
+- 그중에서도 **Crop + Color distortion** 조합이 가장 큰 성능 향상을 보였다.
+
+### 왜 Crop + Color의 성능이 가장 좋을까?
+
+> 모델이 **short cut(지름길)** 으로 학습되는 것을 방지하기 때문이다.
+
+- Crop만 쓰면 모델이 색상 히스토그램 같은 저수준 통계만 보고도 같은 이미지를 구분할 수 있어 "꼼수 학습"이 일어난다.
+- Color distortion을 추가함으로써 색상 통계를 무너뜨리고, 모델이 **진짜 semantic 구조** 를 학습하도록 강제한다.
+
+### 파이프라인 및 Positive Pair 매칭 (이미지 요약)
+- 같은 원본 이미지(예: 고양이)에서 파생된 두 augmented view의 임베딩은 **Pull together**, 다른 이미지(예: 강아지)에서 나온 임베딩은 **Push apart** 하도록 학습한다.
+- 배치 크기 $N$에서 두 view `z1`, `z2`를 concat한 `2N × 2N` 유사도 행렬을 만들면, 자기 자신(주대각선)을 제외한 positive pair 위치는 `z1[i] ↔ z2[i]`, `z2[i] ↔ z1[i]` (예: 배치 3 기준 타깃 인덱스 `[3, 4, 5, 0, 1, 2]`)에 해당한다.
+
+---
+
+## Architecture
+
+### Projection Head
+
+- **Non-linear projection head** 가 linear보다 성능이 좋다.
+- Projection Head의 **output dimension** 에는 성능이 크게 민감하지 않다.
+
+### h vs g(h) — 어느 쪽을 쓸 것인가?
+
+SSL을 통해 학습했다고 가정했을 때, downstream task에 쓸 representation으로 **projection head 이전의 h를 쓸지, 이후의 g(h)를 쓸지** 가 문제된다.
+
+$$
+x \;\xrightarrow{\text{backbone}}\; h \;\xrightarrow{\text{projection head } g}\; g(h) \;\longrightarrow\; \text{InfoNCE Loss}
+$$
+
+- **h**: 백본 출력. 더 풍부한 semantic / local 정보를 포함.
+- **g(h)**: Non-linear transformation의 결과. Contrastive Loss에 최적화된 공간으로 매핑되면서, 일부 **local 정보가 사라진다**.
+
+> **결론: Downstream task에 사용할 때는 projection head를 떼어내고 h를 사용한다.**
+
+---
+
+## Loss 분석
+
+- InfoNCE 외에도 다른 손실 함수(Margin loss, Logistic loss 등)를 실험적으로 비교하였다.
+- 이때 **분류하기 어려운(hard) negative sample에 더 큰 가중치** 가 자연스럽게 적용되는 성질을 가진다.
+- 결론적으로 **InfoNCE Loss를 사용하는 것이 SOTA 성능** 을 보인다.
+
+### 배치 사이즈의 영향
+
+- **배치가 커질수록 성능이 좋아진다.**
+- 배치가 작을 때는 같은 클래스(semantic)의 이미지가 negative로 처리될 가능성이 있다 (false negative).
+- 배치가 커지면 "분명한(clear) negative" 샘플이 더 많이 섞이게 되므로, contrastive 신호가 더 강해진다.
+
+---
+
+## Evaluation
+
+SOTA와의 비교는 아래 세 가지 프로토콜로 진행되었다.
+
+| 평가 방식 | 설명 |
+|---|---|
+| **Linear Evaluation** | ResNet-50을 SSL로 pre-train한 후 백본을 freeze하고, 위에 linear classifier만 붙여 fine-tuning |
+| **Semi-Supervised Learning** | ImageNet의 **1% / 10%** 라벨만 사용하여 fine-tuning |
+| **Transfer Learning** | ImageNet으로 pre-train한 뒤, 다양한 downstream 데이터셋에 전이 학습 |
+
+세 프로토콜 모두에서 SimCLR은 기존 SSL 방법론 대비 경쟁력 있는 성능을 보였다.
+
+---
+
+## Conclusion
+
+- SimCLR은 기존 Classic SSL 방법론보다 **성능은 좋지만**, 학습이 **Negative sample에 크게 의존** 한다.
+- 결과적으로 **배치 사이즈를 매우 크게** 가져가야 하고, 이 부분에서 **학습 비용(메모리, GPU, 연산)** 이 매우 커진다는 한계가 있다.
+- 이러한 한계는 이후 **MoCo, BYOL, SimSiam, Barlow Twins** 등의 방법론이 극복하려 시도하는 지점이다.
+
+---
+
+# 구현 코드 설명
 
 ## Method Code 설명
 
@@ -47,8 +179,6 @@ SimCLR은 **배치를 크게 가져갈수록 성능이 좋아진다**. 멀티 GP
 - `y` 의 앞쪽 `N` 개는 `z1`, 뒤쪽 `N` 개는 `z2` 에 해당한다.
 - 따라서 `z1[i]` 의 positive는 `y[N + i]` (즉 `z2[i]`), `z2[i]` 의 positive는 `y[i]` 이다.
 - 이를 그대로 길이 `2N` 의 라벨 텐서로 만들어 `CrossEntropyLoss` 에 넘긴다.
-
-../resources/스크린샷 2026-04-10 오전 9.34.05.png
 
 ### 6) Calculate loss
 
@@ -461,3 +591,10 @@ class AllGather(torch.autograd.Function):
 if __name__ == '__main__':
     main()
 ```
+
+---
+
+## 관련 개념
+- [SSL Overview](/notes/machine-learning/ssl/ssl-overview/)
+- [MoCo](/notes/machine-learning/ssl/moco/)
+- [BYOL](/notes/machine-learning/ssl/byol/)

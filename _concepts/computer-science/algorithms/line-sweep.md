@@ -44,7 +44,7 @@ class Solution:
         active = list()
         res = []
         prev = None
-
+        
         for time, action, name in events:
             if prev is not None and prev < time:
                 res.append([str(prev), str(time), ",".join(list(active))])
@@ -53,6 +53,7 @@ class Solution:
             else:
                 active.remove(name)
             prev = time
+            
         return res
 
 ```

@@ -56,6 +56,6 @@ $$
 
 Classic SSL의 한계를 극복하기 위해, 유사한 샘플(positive pair)은 임베딩 공간에서 **가깝게**, 상이한 샘플(negative pair)은 **멀게** 배치하는 **Contrastive Learning**과 이를 확장한 **Non-contrastive SSL**이 발전했다.
 
-- **Contrastive**: SimCLR, MoCo
-- **Non-contrastive (Asymmetric)**: BYOL, SimSiam
-- **Redundancy Reduction**: Barlow Twins
+- **Contrastive**: [SimCLR](/notes/machine-learning/ssl/simclr/), [MoCo](/notes/machine-learning/ssl/moco/)
+- **Non-contrastive (Asymmetric)**: [BYOL](/notes/machine-learning/ssl/byol/), [SimSiam](/notes/machine-learning/ssl/simsiam/)
+- **Redundancy Reduction**: [Barlow Twins](/notes/machine-learning/ssl/barlow-twins/)
