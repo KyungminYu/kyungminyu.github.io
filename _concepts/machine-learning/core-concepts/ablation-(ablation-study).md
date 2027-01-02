@@ -1,7 +1,7 @@
 ---
-title: "Ablation"
-permalink: /notes/machine-learning/core-concepts/ablation/
-source_note: "Machine Learning/Core Concepts/Ablation.md"
+title: "Ablation (Ablation Study)"
+permalink: /notes/machine-learning/core-concepts/ablation-(ablation-study)/
+source_note: "Machine Learning/Core Concepts/Ablation (Ablation Study).md"
 updated_at: "2027-01-01"
 folder: "Machine Learning/Core Concepts"
 ---

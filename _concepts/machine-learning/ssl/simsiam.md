@@ -181,7 +181,7 @@ SimSiam은 BYOL에서 momentum encoder를 제거한 구조이다. 따라서 중�
 
 > Momentum encoder 없이도 collapse를 막을 수 있다면, 실제로 필요한 요소는 무엇인가?
 
-논문에서는 stop-gradient, predictor, batch size, similarity function, symmetrization 등을 [ablation study](/notes/machine-learning/core-concepts/ablation/)로 분석한다.
+논문에서는 stop-gradient, predictor, batch size, similarity function, symmetrization 등을 [ablation study](/notes/machine-learning/core-concepts/ablation-(ablation-study)/)로 분석한다.
 
 ---
 

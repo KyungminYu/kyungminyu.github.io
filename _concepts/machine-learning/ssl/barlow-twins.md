@@ -176,7 +176,7 @@ Barlow Twins: feature-wise comparison
 ## 핵심 체크포인트
 
 - Barlow Twins가 "large batch가 전혀 필요 없다"는 뜻은 아니다.
-- 논문 기본 실험은 큰 batch를 사용하지만, [ablation](/notes/machine-learning/core-concepts/ablation/)에서 batch size 256까지 줄여도 성능 저하가 작다는 점을 보였다.
+- 논문 기본 실험은 큰 batch를 사용하지만, [ablation](/notes/machine-learning/core-concepts/ablation-(ablation-study)/)에서 batch size 256까지 줄여도 성능 저하가 작다는 점을 보였다.
 - Barlow Twins는 predictor head가 없다.
 - downstream task에 사용하는 것은 보통 projector output `z`가 아니라 encoder representation `h`이다.
 - projector output dimension을 크게 할수록 성능이 좋아지는 경향을 보였다.
@@ -203,7 +203,7 @@ Barlow Twins는 positive pair만 사용하는 non-contrastive SSL 방법이다. 
 
 ---
 
-## Barlow Twins 실험과 [Ablation](/notes/machine-learning/core-concepts/ablation/)
+## Barlow Twins 실험과 [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/)
 
 Barlow Twins 논문의 실험은 단순히 성능을 보여주는 데서 끝나지 않는다. 논문의 핵심 주장은 다음과 같다.
 
@@ -267,7 +267,7 @@ Projector: 8192 -> 8192 -> 8192
 | lambda | 약 `5e-3` |
 | backbone | ResNet-50 |
 
-논문 기본 학습은 batch size 2048을 사용했고, [ablation](/notes/machine-learning/core-concepts/ablation/)에서 batch size 256까지 줄여도 성능 저하가 작다는 것을 보였다.
+논문 기본 학습은 batch size 2048을 사용했고, [ablation](/notes/machine-learning/core-concepts/ablation-(ablation-study)/)에서 batch size 256까지 줄여도 성능 저하가 작다는 것을 보였다.
 
 강의 코드 `train_barlowtwins.py`는 논문을 단순화한 구현에 가깝다. 예를 들어 optimizer가 LARS가 아니라 SGD이고, epoch도 기본값 100으로 설정되어 있다.
 
@@ -305,9 +305,9 @@ Object detection과 semantic segmentation 같은 dense prediction task에도 tra
 
 ---
 
-## [Ablation](/notes/machine-learning/core-concepts/ablation/) 1: Loss Function
+## [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/) 1: Loss Function
 
-가장 중요한 [ablation](/notes/machine-learning/core-concepts/ablation/)은 Barlow Twins loss의 두 항이 각각 필요한지 확인하는 것이다.
+가장 중요한 [ablation](/notes/machine-learning/core-concepts/ablation-(ablation-study)/)은 Barlow Twins loss의 두 항이 각각 필요한지 확인하는 것이다.
 
 ```text
 L_BT = on-diagonal term + lambda * off-diagonal term
@@ -324,7 +324,7 @@ off-diagonal term은 feature dimension들을 decorrelation한다. 이 항이 Bar
 
 ---
 
-## [Ablation](/notes/machine-learning/core-concepts/ablation/) 2: Robustness to Batch Size
+## [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/) 2: Robustness to Batch Size
 
 Contrastive learning은 batch size가 줄면 negative sample 수가 줄어 성능이 떨어지기 쉽다.
 
@@ -336,7 +336,7 @@ Barlow Twins는 negative sample을 쓰지 않기 때문에 batch size에 덜 민
 
 ---
 
-## [Ablation](/notes/machine-learning/core-concepts/ablation/) 3: Removing Augmentations
+## [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/) 3: Removing Augmentations
 
 Barlow Twins는 augmentation 제거에 완전히 강하지 않다.
 
@@ -348,7 +348,7 @@ augmentation은 두 view가 같은 semantic content를 유지하면서도 low-le
 
 ---
 
-## [Ablation](/notes/machine-learning/core-concepts/ablation/) 4: Projector Dimensionality
+## [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/) 4: Projector Dimensionality
 
 Barlow Twins의 흥미로운 결과 중 하나는 projector output dimension이 커질수록 성능이 좋아진다는 점이다.
 
@@ -367,7 +367,7 @@ embedding dimension D가 커짐
 
 ---
 
-## [Ablation](/notes/machine-learning/core-concepts/ablation/) 5: Breaking Symmetry
+## [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/) 5: Breaking Symmetry
 
 BYOL과 SimSiam은 collapse를 피하기 위해 predictor, stop-gradient, momentum update 같은 비대칭성을 사용한다.
 
@@ -414,7 +414,7 @@ Barlow Twins는 이 질문들에 대해 다음과 같은 답을 제시한다.
 
 Barlow Twins의 실험은 redundancy reduction이 SSL objective로 충분히 강력하다는 것을 보여준다.
 
-특히 중요한 [ablation](/notes/machine-learning/core-concepts/ablation/)은 batch size, augmentation, projector dimensionality, symmetry breaking이다. 이 실험들을 통해 Barlow Twins는 기존 contrastive learning의 negative sample 의존도와 BYOL/SimSiam의 asymmetric mechanism 의존도를 모두 줄일 수 있음을 주장한다.
+특히 중요한 [ablation](/notes/machine-learning/core-concepts/ablation-(ablation-study)/)은 batch size, augmentation, projector dimensionality, symmetry breaking이다. 이 실험들을 통해 Barlow Twins는 기존 contrastive learning의 negative sample 의존도와 BYOL/SimSiam의 asymmetric mechanism 의존도를 모두 줄일 수 있음을 주장한다.
 
 ---
 

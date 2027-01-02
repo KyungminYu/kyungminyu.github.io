@@ -113,7 +113,7 @@ MoCo는 학습을 **사전(dictionary) 조회** 문제로 바라본다.
 
 ## Experiments
 
-### [Ablation](/notes/machine-learning/core-concepts/ablation/): Momentum
+### [../Core Concepts/Ablation (Ablation Study)](/notes/machine-learning/core-concepts/ablation-(ablation-study)/): Momentum
 
 - Query Encoder와 Key Encoder가 같은 가중치를 공유할 때 ($m = 0$) 성능이 가장 낮다.
 - Momentum $m$ 이 클수록 (weight가 천천히 변할수록) 성능이 상승한다.
