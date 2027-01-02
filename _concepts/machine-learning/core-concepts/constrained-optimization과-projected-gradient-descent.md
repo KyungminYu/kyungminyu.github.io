@@ -2,7 +2,7 @@
 title: "Constrained Optimization과 Projected Gradient Descent"
 permalink: /notes/machine-learning/core-concepts/constrained-optimization과-projected-gradient-descent/
 source_note: "Machine Learning/Core Concepts/Constrained Optimization과 Projected Gradient Descent.md"
-updated_at: "2026-12-03"
+updated_at: "2027-01-01"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->
@@ -59,4 +59,4 @@ Box clipping이나 equality projection 하나만으로는 교집합 projection�
 
 ## 연결
 
-[Support Vector Machine](/notes/machine-learning/core-concepts/support-vector-machine/) · [Quadratic Form과 PSD](/notes/machine-learning/math-&-linear-algebra/quadratic-form과-psd/) · [부분공간 Span 직교 Projection](/notes/machine-learning/math-&-linear-algebra/부분공간-span-직교-projection/)
+[Support Vector Machine](/notes/machine-learning/core-concepts/support-vector-machine/) · [../../Math & Linear Algebra/Quadratic Form과 PSD](/notes/math-&-linear-algebra/quadratic-form과-psd/) · [../../Math & Linear Algebra/부분공간 Span 직교 Projection](/notes/math-&-linear-algebra/부분공간-span-직교-projection/)

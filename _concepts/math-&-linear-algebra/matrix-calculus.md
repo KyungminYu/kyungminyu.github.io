@@ -1,9 +1,9 @@
 ---
 title: "Matrix Calculus"
-permalink: /notes/machine-learning/math-&-linear-algebra/matrix-calculus/
-source_note: "Machine Learning/Math & Linear Algebra/Matrix Calculus.md"
+permalink: /notes/math-&-linear-algebra/matrix-calculus/
+source_note: "Math & Linear Algebra/Matrix Calculus.md"
 updated_at: "2026-10-02"
-folder: "Machine Learning/Math & Linear Algebra"
+folder: "Math & Linear Algebra"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 

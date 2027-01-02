@@ -87,4 +87,4 @@ $$
 
 ## 연결
 
-[데이터 분할과 평가 누수](/notes/machine-learning/core-concepts/데이터-분할과-평가-누수/) · [통계적 추론](/notes/machine-learning/math-&-linear-algebra/통계적-추론/)
+[데이터 분할과 평가 누수](/notes/machine-learning/core-concepts/데이터-분할과-평가-누수/) · [../Math & Linear Algebra/통계적 추론](/notes/math-&-linear-algebra/통계적-추론/)

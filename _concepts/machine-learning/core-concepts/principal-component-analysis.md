@@ -2,7 +2,7 @@
 title: "Principal Component Analysis"
 permalink: /notes/machine-learning/core-concepts/principal-component-analysis/
 source_note: "Machine Learning/Core Concepts/Principal Component Analysis.md"
-updated_at: "2026-12-30"
+updated_at: "2027-01-01"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->
@@ -27,5 +27,5 @@ $$
 
 시험에서는 centering의 필요성, eigenvector 유도, explained variance, projection/reconstruction 계산을 함께 묻기 쉽다.
 
-관련: [Eigenvalue와 SVD](/notes/machine-learning/math-&-linear-algebra/eigenvalue와-svd/), [부분공간 Span 직교 Projection](/notes/machine-learning/math-&-linear-algebra/부분공간-span-직교-projection/)
+관련: [../../Math & Linear Algebra/Eigenvalue와 SVD](/notes/math-&-linear-algebra/eigenvalue와-svd/), [../../Math & Linear Algebra/부분공간 Span 직교 Projection](/notes/math-&-linear-algebra/부분공간-span-직교-projection/)
 

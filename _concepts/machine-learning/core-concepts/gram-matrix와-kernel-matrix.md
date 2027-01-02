@@ -2,7 +2,7 @@
 title: "Gram Matrix와 Kernel Matrix"
 permalink: /notes/machine-learning/core-concepts/gram-matrix와-kernel-matrix/
 source_note: "Machine Learning/Core Concepts/Gram Matrix와 Kernel Matrix.md"
-updated_at: "2026-10-02"
+updated_at: "2027-01-01"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->
@@ -49,5 +49,5 @@ Kernel method는 후자를 explicit feature 없이 계산한다.
 
 ## 연결
 
-[Kernel Method](/notes/machine-learning/core-concepts/kernel-method/) · [Quadratic Form과 PSD](/notes/machine-learning/math-&-linear-algebra/quadratic-form과-psd/) · [행렬 곱과 Shape 추적](/notes/machine-learning/math-&-linear-algebra/행렬-곱과-shape-추적/)
+[Kernel Method](/notes/machine-learning/core-concepts/kernel-method/) · [../../Math & Linear Algebra/Quadratic Form과 PSD](/notes/math-&-linear-algebra/quadratic-form과-psd/) · [../../Math & Linear Algebra/행렬 곱과 Shape 추적](/notes/math-&-linear-algebra/행렬-곱과-shape-추적/)
 

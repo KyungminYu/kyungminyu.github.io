@@ -25,5 +25,5 @@ $$
 
 시험에서는 squared distance table, centroid update, convergence 판단, final objective를 손으로 계산하는 연습이 최우선이다.
 
-관련: [Expectation-Maximization과 Gaussian Mixture Model](/notes/machine-learning/core-concepts/expectation-maximization과-gaussian-mixture-model/), [내적 Norm 거리](/notes/machine-learning/math-&-linear-algebra/내적-norm-거리/)
+관련: [Expectation-Maximization과 Gaussian Mixture Model](/notes/machine-learning/core-concepts/expectation-maximization과-gaussian-mixture-model/), [../Math & Linear Algebra/내적 Norm 거리](/notes/math-&-linear-algebra/내적-norm-거리/)
 

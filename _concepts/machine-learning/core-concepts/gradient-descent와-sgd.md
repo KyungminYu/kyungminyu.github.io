@@ -2,7 +2,7 @@
 title: "Gradient Descent와 SGD"
 permalink: /notes/machine-learning/core-concepts/gradient-descent와-sgd/
 source_note: "Machine Learning/Core Concepts/Gradient Descent와 SGD.md"
-updated_at: "2026-12-30"
+updated_at: "2027-01-01"
 folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->
@@ -34,4 +34,4 @@ Objective가 같은 해를 여러 개 허용해도 initialization과 update traj
 
 ## 연결
 
-[Convexity](/notes/machine-learning/math-&-linear-algebra/convexity/) · [Empirical Risk Minimization](/notes/machine-learning/core-concepts/empirical-risk-minimization/) · [Regularization](/notes/machine-learning/core-concepts/regularization/)
+[../../Math & Linear Algebra/Convexity](/notes/math-&-linear-algebra/convexity/) · [Empirical Risk Minimization](/notes/machine-learning/core-concepts/empirical-risk-minimization/) · [Regularization](/notes/machine-learning/core-concepts/regularization/)
