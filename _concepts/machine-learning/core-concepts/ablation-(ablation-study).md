@@ -14,7 +14,7 @@ folder: "Machine Learning/Core Concepts"
 
 ---
 
-## 예시 (Examples)
+## Example
 
 - **[SimSiam](/notes/machine-learning/ssl/simsiam/)**: `Stop-gradient` 또는 `Predictor`를 제거했을 때 representation collapse가 발생하는지 확인하여 두 요소의 필수성을 검증.
 - **[Barlow Twins](/notes/machine-learning/ssl/barlow-twins/)**: Loss에서 `off-diagonal term`을 제거했을 때 feature dimension 간 중복(redundancy)이 커지는지 확인.
