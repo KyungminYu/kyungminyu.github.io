@@ -30,5 +30,29 @@ Result: `1–3: A`, `3–5: A,B`, `5–7: B`.
 Remember: **Sort events → Record the previous interval → Update the state.**
 
 ```
+class Solution:
+    def buildCombinedSchedule(self, roster: list[list[str]]) -> list[list[str]]:
+        if not roster:
+            return []
+
+        events = []
+        for name, start, end in roster:
+            events.append((int(start), 1, name))
+            events.append((int(end), -1, name))
+        events.sort()
+        
+        active = list()
+        res = []
+        prev = None
+
+        for time, action, name in events:
+            if prev is not None and prev < time:
+                res.append([str(prev), str(time), ",".join(list(active))])
+            if action == 1:
+                active.append(name)
+            else:
+                active.remove(name)
+            prev = time
+        return res
 
 ```
