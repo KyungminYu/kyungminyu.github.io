@@ -17,7 +17,7 @@ folder: "Machine Learning/Core Concepts"
 ## Example
 
 - **[SimSiam](/notes/machine-learning/ssl/simsiam/)**: Removing `stop-gradient` or the `predictor` causes representation collapse, demonstrating that both components are essential.
-- **[Barlow Twins](/notes/machine-learning/ssl/barlow-twins/)**: Loss에서 `off-diagonal term`을 제거했을 때 feature dimension 간 중복(redundancy)이 커지는지 확인.
+- **[Barlow Twins](/notes/machine-learning/ssl/barlow-twins/)**: Removing the `off-diagonal` loss term tests whether redundancy reduction is necessary to prevent collapsed representations.
 - **[MoCo](/notes/machine-learning/ssl/moco/)**: Momentum 값($m = 0 \sim 0.999$)을 변화시키며 dictionary 일관성이 성능에 미치는 영향 측정.
 ```
 - **[SimSiam](/notes/machine-learning/ssl/simsiam/)**: Removing `stop-gradient` or the `predictor` causes representation collapse, demonstrating that both components are essential.
