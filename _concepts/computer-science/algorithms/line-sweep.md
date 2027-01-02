@@ -27,4 +27,4 @@ Result: `1–3: A`, `3–5: A,B`, `5–7: B`.
 3. Record the interval from the **previous position to the current position** using the existing state.
 4. Apply all events at the current position.
 
-Remember: **“Sort events → Record the previous interval → Update the state.”**
+Remember: **“Sort events → Record the previous interval → Update the state.**
