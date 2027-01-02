@@ -11,12 +11,12 @@ folder: "Computer Science/Algorithms"
 
 Example: `A: [1, 5)`, `B: [3, 7)`
 
-|Time|Event|Active|
-|---|---|---|
-|1|Add A|A|
-|3|Add B|A, B|
-|5|Remove A|B|
-|7|Remove B|None|
+| Time | Event    | Active |
+| ---- | -------- | ------ |
+| 1    | Add A    | A      |
+| 3    | Add B    | A, B   |
+| 5    | Remove A | B      |
+| 7    | Remove B | None   |
 
 Result: `1–3: A`, `3–5: A,B`, `5–7: B`.
 
