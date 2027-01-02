@@ -7,7 +7,7 @@ folder: "Computer Science/Algorithms"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
-**Line Sweep = Sort the points where changes happen, then process them in order while updating the current state.**
+**Sort the points where changes happen, then process them in order while updating the current state.**
 
 Example: `A: [1, 5)`, `B: [3, 7)`
 
