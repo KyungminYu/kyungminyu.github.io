@@ -7,11 +7,6 @@ folder: "Machine Learning/Core Concepts"
 ---
 <!-- Generated concept. Do not edit this copy. -->
 
-# Ablation (Ablation Study)
-
-
-## Definition (English)
-
 **Ablation (Ablation Study)** is an experimental method in machine learning and systems research where **individual components of a model (e.g., a module, loss term, data augmentation, or hyperparameter) are systematically removed or modified to measure their individual contribution to overall performance**.
 
 - **Origin**: Borrowed from neuroscience/medicine, where removing part of a tissue or brain region reveals what function it serves.
